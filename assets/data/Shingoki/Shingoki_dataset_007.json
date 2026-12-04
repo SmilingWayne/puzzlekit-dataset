@@ -1,6 +1,6 @@
 {
   "name": "Shingoki",
-  "count": 499,
+  "count": 500,
   "count_sol": 0,
   "data": {
     "15x15_0347_477069": {
@@ -3495,6 +3495,13 @@
       "source": "https://www.puzzle-shingoki.com/?size=17",
       "info": "shingoki.special.daily (2026-12-03)",
       "fetched_at": "2026-12-03T13:00:21+00:00"
+    },
+    "5x5_0289_3313645": {
+      "problem": "6 6\nb6 - - - - b5\n- b2 - - - -\n- b4 - w3 - w4\nw5 - - - - -\n- - b2 - - -\n- - - b3 b2 -",
+      "solution": "",
+      "source": "https://www.puzzle-shingoki.com/?size=0",
+      "info": "shingoki.random.5x5-easy",
+      "fetched_at": "2026-12-04T01:52:21+00:00"
     }
   }
 }
