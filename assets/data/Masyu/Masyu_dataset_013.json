@@ -1,0 +1,14 @@
+{
+  "name": "Masyu",
+  "count": 1,
+  "count_sol": 0,
+  "data": {
+    "25x25_0681_6035204": {
+      "problem": "25 25\n- - - - - - - b - w - - w - - - w - - - - - - - -\nw w - b - - b - w - - - - - - w - - - w - w - b -\n- - - - - - - - - - - b - - - - - w w - - - - - -\n- - w w - - - w - - w - - w - - - - - - w - - b -\n- - - - - w - - - - - - w w - - w w - - - w - - -\n- - - - w - - b - b - w w - - - w - - - - - - - -\n- - w - - - b - - - - - - - w - - - - b - - b - -\n- w - w - w - - - w - - w b - - - - - - - - - w -\n- - - w - - - w - - w - w w - b - w - w b - - - w\n- b - - - - - - - b - - - - - - - - - - - - - - -\n- - - w - b b w - - - - - w w - - w - - - - w - -\n- - - - - b - w - - w w - - - - - w - w w - w - -\n- w - w w - - - - w - w b - - - - - w w - - - - b\n- - - - - - - - b - - - - - b - b - - - w - - w -\nb - w - - b - b - - - - - w - w - - - - - - - - -\nb - - - b - - - - w - w w - - - b - - w - w b - b\n- - - w - w - w - - w - w - - - - w - - - - - - -\n- - - - - - - - - w - - - - w - - - - - b - - - w\n- - b - - - - - - - - - b - - w - - - - - - w - -\nb - - - - - b - w - b - - - - - b - - - b - - - b\n- - w w - - - - b - - b - - - - - w - w - - - - -\n- - - - w w w - - - - b - b w w b - - - b - w - -\n- - - - - - - - - w - - - - - - - - - - - - b w -\n- b - - b - - - b - - w - w - w - - - b - - - - -\n- w - - - - - - - - - - - - - - w - - - b - - w -",
+      "solution": "",
+      "source": "https://www.puzzle-masyu.com/?size=18",
+      "info": "masyu.random.25x25-hard",
+      "fetched_at": "2026-12-05T08:52:11+00:00"
+    }
+  }
+}
