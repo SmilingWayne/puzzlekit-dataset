@@ -1,6 +1,6 @@
 {
   "name": "Shakashaka",
-  "count": 158,
+  "count": 162,
   "count_sol": 0,
   "data": {
     "30x30_0102_2026-11-23": {
@@ -1108,6 +1108,34 @@
       "source": "https://www.puzzle-shakashaka.com/?size=4",
       "info": "shakashaka.random.25x25",
       "fetched_at": "2026-12-08T11:47:08+00:00"
+    },
+    "5x5_0230_1938830": {
+      "problem": "5 5\n- - - - 1\n- - - - -\n0 - - - -\n- - - - -\nx - - x -",
+      "solution": "",
+      "source": "https://www.puzzle-shakashaka.com/?size=0",
+      "info": "shakashaka.random.5x5",
+      "fetched_at": "2026-12-08T22:11:16+00:00"
+    },
+    "10x10_0231_7063295": {
+      "problem": "10 10\n- x - - 3 - - x - x\n- - - - - - - - - -\nx - - - - - x - - -\n- - - - - - - - - 1\n- - 4 - - - - - - -\nx - - - 1 - x - - -\n- - - - - - - - - 3\n- - - - - - - x - -\n2 - - - - - - - - -\n- - - - - 0 x - - x",
+      "solution": "",
+      "source": "https://www.puzzle-shakashaka.com/?size=1",
+      "info": "shakashaka.random.10x10",
+      "fetched_at": "2026-12-08T22:11:16+00:00"
+    },
+    "15x15_0232_6379402": {
+      "problem": "15 15\nx - - - x - - - 1 - - - - - 0\n- - - x - - x x - - - - - - -\n- - - - - - - - - - 4 - - - x\n- - 3 - - x - - - x - - - - -\nx - - x - - - - 3 - - - - - -\n0 - - - - x - - - - - - x - -\nx - - - - - - x - - - 0 - - -\nx - - 3 - - - - 4 - - - - - 2\n- - - - 4 - - - - - - - - - -\n- - - - - - - - - x - - - - -\n- - 4 - - - - - - - - - 4 - -\n- - - - - - - - - - x - - x -\n- - - - - - 4 - - 4 - - - x -\n- - - - - - - - x - - - - - -\n2 - - - - x - - - - - x - - x",
+      "solution": "",
+      "source": "https://www.puzzle-shakashaka.com/?size=2",
+      "info": "shakashaka.random.15x15",
+      "fetched_at": "2026-12-08T22:11:16+00:00"
+    },
+    "20x20_0230_97245": {
+      "problem": "20 20\n- - - - x - - - - - x - - - - - x - - x\n- - x x - - - - - - 0 - - - - - - x - -\nx - - - - - - x - - x - - - - - x - - -\n- - - - 4 - - - - - 2 - - - - 3 - - - -\n- - - - - - - - - - - - - - - - - - 3 -\n- - 3 - - - 2 - - - - 3 - - - - 3 - - -\n- - - - - - - - - - x - x - - 3 - - - -\nx 2 - - - - - - - - - - - x - - - - x -\n- - - - x - - - - - x - - - - - - - - x\n- - - - - - - - - 3 - - - 2 - - - - x -\nx 0 x 1 - - - - 4 - - - - - - - - x - -\nx - - - 2 - - - - - - - x - - - - - - -\nx - - - 2 - - - - x - - - - - - - x x -\n- - - 3 - - - - - - 2 - - 4 - - 3 - - x\n2 - - - - - 3 - - - - 1 - - - - - x - -\n- - - - - x - - - - - - - - - - - - - -\n- - - - - - - 2 - - - - - - - - - - - x\n- - 2 - 3 - - - x - - - - 3 - - - x - -\n- - - - - - - - - - - - - - x - - - - -\n1 - - - - - 3 - - - x - - 1 - - - 2 - -",
+      "solution": "",
+      "source": "https://www.puzzle-shakashaka.com/?size=3",
+      "info": "shakashaka.random.20x20",
+      "fetched_at": "2026-12-08T22:11:16+00:00"
     }
   }
 }
