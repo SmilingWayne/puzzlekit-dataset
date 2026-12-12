@@ -28,11 +28,11 @@ function custom(name, [h, w, ...params], rows) {
       return rows.flat().some((v) => v === '@' || v === '#');
     case 'CountryRoad':
       return rows.slice(+h).flat().includes('@');
-    case 'Magnetic':
-      return rows
-        .slice(4, 4 + Number(h))
-        .flat()
-        .includes('x');
+    case 'Magnetic': {
+      // An x on a hole is padding. On a tile it fixes a neutral magnet.
+      const tiles = rows.slice(4 + Number(h)).flat();
+      return rows.slice(4, 4 + Number(h)).flat().some((v, i) => v === 'x' && tiles[i] !== '@');
+    }
     case 'Skyscraper':
       return params[0] !== w || params.length > 1;
     default:
