@@ -1,6 +1,6 @@
 {
   "name": "Sudoku",
-  "count_pbl": 1050,
+  "count_pbl": 1175,
   "count_sol": 0,
   "size_min": [
     1,
@@ -22,7 +22,7 @@
     },
     {
       "file": "Sudoku_dataset_002.jsonl",
-      "count": 50
+      "count": 175
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "name": "Shugaku",
-  "count_pbl": 844,
+  "count_pbl": 932,
   "count_sol": 0,
   "size_min": [
     1,
@@ -10,7 +10,7 @@
     45,
     31
   ],
-  "count_spec": 66,
+  "count_spec": 76,
   "shards": [
     {
       "file": "Shugaku_dataset_000.jsonl",
@@ -18,7 +18,7 @@
     },
     {
       "file": "Shugaku_dataset_001.jsonl",
-      "count": 344
+      "count": 432
     }
   ]
 }

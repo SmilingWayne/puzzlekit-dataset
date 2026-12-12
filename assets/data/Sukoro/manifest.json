@@ -1,6 +1,6 @@
 {
   "name": "Sukoro",
-  "count_pbl": 169,
+  "count_pbl": 309,
   "count_sol": 0,
   "size_min": [
     3,
@@ -10,11 +10,11 @@
     24,
     29
   ],
-  "count_spec": 17,
+  "count_spec": 18,
   "shards": [
     {
       "file": "Sukoro_dataset_000.jsonl",
-      "count": 169
+      "count": 309
     }
   ]
 }

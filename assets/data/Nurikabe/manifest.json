@@ -1,6 +1,6 @@
 {
   "name": "Nurikabe",
-  "count_pbl": 3567,
+  "count_pbl": 4570,
   "count_sol": 0,
   "size_min": [
     1,
@@ -10,7 +10,7 @@
     45,
     70
   ],
-  "count_spec": 150,
+  "count_spec": 173,
   "shards": [
     {
       "file": "Nurikabe_dataset_000.jsonl",
@@ -42,7 +42,15 @@
     },
     {
       "file": "Nurikabe_dataset_007.jsonl",
-      "count": 67
+      "count": 500
+    },
+    {
+      "file": "Nurikabe_dataset_008.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Nurikabe_dataset_009.jsonl",
+      "count": 70
     }
   ]
 }

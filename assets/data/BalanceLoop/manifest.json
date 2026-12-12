@@ -1,6 +1,6 @@
 {
   "name": "BalanceLoop",
-  "count_pbl": 167,
+  "count_pbl": 217,
   "count_sol": 0,
   "size_min": [
     5,
@@ -10,11 +10,11 @@
     25,
     30
   ],
-  "count_spec": 20,
+  "count_spec": 21,
   "shards": [
     {
       "file": "BalanceLoop_dataset_000.jsonl",
-      "count": 167
+      "count": 217
     }
   ]
 }

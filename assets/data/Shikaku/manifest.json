@@ -1,6 +1,6 @@
 {
   "name": "Shikaku",
-  "count_pbl": 1644,
+  "count_pbl": 1974,
   "count_sol": 0,
   "size_min": [
     1,
@@ -10,7 +10,7 @@
     114,
     133
   ],
-  "count_spec": 101,
+  "count_spec": 109,
   "shards": [
     {
       "file": "Shikaku_dataset_000.jsonl",
@@ -26,7 +26,7 @@
     },
     {
       "file": "Shikaku_dataset_003.jsonl",
-      "count": 144
+      "count": 474
     }
   ]
 }

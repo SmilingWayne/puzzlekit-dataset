@@ -1,6 +1,6 @@
 {
   "name": "NumberLink",
-  "count_pbl": 1788,
+  "count_pbl": 2190,
   "count_sol": 0,
   "size_min": [
     2,
@@ -10,7 +10,7 @@
     40,
     50
   ],
-  "count_spec": 76,
+  "count_spec": 83,
   "shards": [
     {
       "file": "NumberLink_dataset_000.jsonl",
@@ -26,7 +26,11 @@
     },
     {
       "file": "NumberLink_dataset_003.jsonl",
-      "count": 288
+      "count": 500
+    },
+    {
+      "file": "NumberLink_dataset_004.jsonl",
+      "count": 190
     }
   ]
 }

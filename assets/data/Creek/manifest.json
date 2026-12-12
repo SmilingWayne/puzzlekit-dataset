@@ -1,6 +1,6 @@
 {
   "name": "Creek",
-  "count_pbl": 607,
+  "count_pbl": 846,
   "count_sol": 0,
   "size_min": [
     3,
@@ -10,7 +10,7 @@
     100,
     100
   ],
-  "count_spec": 34,
+  "count_spec": 57,
   "shards": [
     {
       "file": "Creek_dataset_000.jsonl",
@@ -18,7 +18,7 @@
     },
     {
       "file": "Creek_dataset_001.jsonl",
-      "count": 107
+      "count": 346
     }
   ]
 }

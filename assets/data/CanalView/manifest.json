@@ -1,6 +1,6 @@
 {
   "name": "CanalView",
-  "count_pbl": 75,
+  "count_pbl": 185,
   "count_sol": 0,
   "size_min": [
     3,
@@ -10,11 +10,11 @@
     9,
     34
   ],
-  "count_spec": 15,
+  "count_spec": 17,
   "shards": [
     {
       "file": "CanalView_dataset_000.jsonl",
-      "count": 75
+      "count": 185
     }
   ]
 }

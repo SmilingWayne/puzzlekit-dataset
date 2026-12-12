@@ -1,6 +1,6 @@
 {
   "name": "Nurimisaki",
-  "count_pbl": 1979,
+  "count_pbl": 2079,
   "count_sol": 0,
   "size_min": [
     1,
@@ -26,7 +26,11 @@
     },
     {
       "file": "Nurimisaki_dataset_003.jsonl",
-      "count": 479
+      "count": 500
+    },
+    {
+      "file": "Nurimisaki_dataset_004.jsonl",
+      "count": 79
     }
   ]
 }

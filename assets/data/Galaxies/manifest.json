@@ -1,6 +1,6 @@
 {
   "name": "Galaxies",
-  "count_pbl": 1014,
+  "count_pbl": 1591,
   "count_sol": 0,
   "size_min": [
     2,
@@ -10,7 +10,7 @@
     58,
     78
   ],
-  "count_spec": 145,
+  "count_spec": 147,
   "shards": [
     {
       "file": "Galaxies_dataset_000.jsonl",
@@ -22,7 +22,11 @@
     },
     {
       "file": "Galaxies_dataset_002.jsonl",
-      "count": 14
+      "count": 500
+    },
+    {
+      "file": "Galaxies_dataset_003.jsonl",
+      "count": 91
     }
   ]
 }

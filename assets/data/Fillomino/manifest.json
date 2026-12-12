@@ -1,16 +1,16 @@
 {
   "name": "Fillomino",
-  "count_pbl": 1799,
+  "count_pbl": 2614,
   "count_sol": 0,
   "size_min": [
     1,
     1
   ],
   "size_max": [
-    45,
-    31
+    50,
+    64
   ],
-  "count_spec": 70,
+  "count_spec": 105,
   "shards": [
     {
       "file": "Fillomino_dataset_000.jsonl",
@@ -26,7 +26,15 @@
     },
     {
       "file": "Fillomino_dataset_003.jsonl",
-      "count": 299
+      "count": 500
+    },
+    {
+      "file": "Fillomino_dataset_004.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Fillomino_dataset_005.jsonl",
+      "count": 114
     }
   ]
 }

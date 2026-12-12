@@ -1,6 +1,6 @@
 {
   "name": "YinYang",
-  "count_pbl": 154,
+  "count_pbl": 324,
   "count_sol": 0,
   "size_min": [
     3,
@@ -10,11 +10,11 @@
     18,
     22
   ],
-  "count_spec": 23,
+  "count_spec": 24,
   "shards": [
     {
       "file": "YinYang_dataset_000.jsonl",
-      "count": 154
+      "count": 324
     }
   ]
 }

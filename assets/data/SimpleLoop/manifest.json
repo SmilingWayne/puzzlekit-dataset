@@ -1,6 +1,6 @@
 {
   "name": "SimpleLoop",
-  "count_pbl": 1214,
+  "count_pbl": 1237,
   "count_sol": 0,
   "size_min": [
     3,
@@ -10,7 +10,7 @@
     75,
     75
   ],
-  "count_spec": 120,
+  "count_spec": 121,
   "shards": [
     {
       "file": "SimpleLoop_dataset_000.jsonl",
@@ -22,7 +22,7 @@
     },
     {
       "file": "SimpleLoop_dataset_002.jsonl",
-      "count": 214
+      "count": 237
     }
   ]
 }
