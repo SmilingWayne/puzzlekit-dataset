@@ -1,6 +1,6 @@
 {
   "name": "Snake",
-  "count_pbl": 153,
+  "count_pbl": 383,
   "count_sol": 0,
   "size_min": [
     5,
@@ -14,7 +14,7 @@
   "shards": [
     {
       "file": "Snake_dataset_000.jsonl",
-      "count": 153
+      "count": 383
     }
   ]
 }

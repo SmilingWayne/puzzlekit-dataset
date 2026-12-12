@@ -1,6 +1,6 @@
 {
   "name": "TilePaint",
-  "count_pbl": 39,
+  "count_pbl": 416,
   "count_sol": 0,
   "size_min": [
     5,
@@ -10,11 +10,11 @@
     19,
     29
   ],
-  "count_spec": 15,
+  "count_spec": 16,
   "shards": [
     {
       "file": "TilePaint_dataset_000.jsonl",
-      "count": 39
+      "count": 416
     }
   ]
 }

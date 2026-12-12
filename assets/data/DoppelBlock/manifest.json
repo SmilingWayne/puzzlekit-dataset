@@ -1,6 +1,6 @@
 {
   "name": "DoppelBlock",
-  "count_pbl": 143,
+  "count_pbl": 383,
   "count_sol": 0,
   "size_min": [
     2,
@@ -14,7 +14,7 @@
   "shards": [
     {
       "file": "DoppelBlock_dataset_000.jsonl",
-      "count": 143
+      "count": 383
     }
   ]
 }

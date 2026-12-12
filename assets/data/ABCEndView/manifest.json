@@ -1,6 +1,6 @@
 {
   "name": "ABCEndView",
-  "count_pbl": 100,
+  "count_pbl": 706,
   "count_sol": 0,
   "size_min": [
     3,
@@ -14,7 +14,11 @@
   "shards": [
     {
       "file": "ABCEndView_dataset_000.jsonl",
-      "count": 100
+      "count": 500
+    },
+    {
+      "file": "ABCEndView_dataset_001.jsonl",
+      "count": 206
     }
   ]
 }

@@ -1,20 +1,24 @@
 {
   "name": "Battleship",
-  "count_pbl": 40,
+  "count_pbl": 899,
   "count_sol": 0,
   "size_min": [
     5,
     5
   ],
   "size_max": [
-    15,
-    15
+    30,
+    30
   ],
-  "count_spec": 13,
+  "count_spec": 15,
   "shards": [
     {
       "file": "Battleship_dataset_000.jsonl",
-      "count": 40
+      "count": 500
+    },
+    {
+      "file": "Battleship_dataset_001.jsonl",
+      "count": 399
     }
   ]
 }
