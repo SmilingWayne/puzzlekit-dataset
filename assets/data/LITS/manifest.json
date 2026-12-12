@@ -1,0 +1,72 @@
+{
+  "name": "LITS",
+  "count_pbl": 6534,
+  "count_sol": 401,
+  "size_min": [
+    1,
+    4
+  ],
+  "size_max": [
+    100,
+    100
+  ],
+  "count_spec": 231,
+  "shards": [
+    {
+      "file": "LITS_dataset_000.jsonl",
+      "count": 500
+    },
+    {
+      "file": "LITS_dataset_001.jsonl",
+      "count": 500
+    },
+    {
+      "file": "LITS_dataset_002.jsonl",
+      "count": 500
+    },
+    {
+      "file": "LITS_dataset_003.jsonl",
+      "count": 500
+    },
+    {
+      "file": "LITS_dataset_004.jsonl",
+      "count": 500
+    },
+    {
+      "file": "LITS_dataset_005.jsonl",
+      "count": 500
+    },
+    {
+      "file": "LITS_dataset_006.jsonl",
+      "count": 500
+    },
+    {
+      "file": "LITS_dataset_007.jsonl",
+      "count": 500
+    },
+    {
+      "file": "LITS_dataset_008.jsonl",
+      "count": 500
+    },
+    {
+      "file": "LITS_dataset_009.jsonl",
+      "count": 500
+    },
+    {
+      "file": "LITS_dataset_010.jsonl",
+      "count": 500
+    },
+    {
+      "file": "LITS_dataset_011.jsonl",
+      "count": 500
+    },
+    {
+      "file": "LITS_dataset_012.jsonl",
+      "count": 500
+    },
+    {
+      "file": "LITS_dataset_013.jsonl",
+      "count": 34
+    }
+  ]
+}

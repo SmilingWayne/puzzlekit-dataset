@@ -1,0 +1,96 @@
+{
+  "name": "Masyu",
+  "count_pbl": 9826,
+  "count_sol": 3169,
+  "size_min": [
+    2,
+    2
+  ],
+  "size_max": [
+    100,
+    100
+  ],
+  "count_spec": 229,
+  "shards": [
+    {
+      "file": "Masyu_dataset_000.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Masyu_dataset_001.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Masyu_dataset_002.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Masyu_dataset_003.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Masyu_dataset_004.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Masyu_dataset_005.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Masyu_dataset_006.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Masyu_dataset_007.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Masyu_dataset_008.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Masyu_dataset_009.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Masyu_dataset_010.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Masyu_dataset_011.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Masyu_dataset_012.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Masyu_dataset_013.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Masyu_dataset_014.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Masyu_dataset_015.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Masyu_dataset_016.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Masyu_dataset_017.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Masyu_dataset_018.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Masyu_dataset_019.jsonl",
+      "count": 326
+    }
+  ]
+}

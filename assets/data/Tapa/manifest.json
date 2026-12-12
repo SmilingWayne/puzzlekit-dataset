@@ -1,0 +1,40 @@
+{
+  "name": "Tapa",
+  "count_pbl": 2677,
+  "count_sol": 0,
+  "size_min": [
+    3,
+    5
+  ],
+  "size_max": [
+    44,
+    44
+  ],
+  "count_spec": 102,
+  "shards": [
+    {
+      "file": "Tapa_dataset_000.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Tapa_dataset_001.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Tapa_dataset_002.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Tapa_dataset_003.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Tapa_dataset_004.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Tapa_dataset_005.jsonl",
+      "count": 177
+    }
+  ]
+}
