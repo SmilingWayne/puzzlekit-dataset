@@ -1,0 +1,20 @@
+{
+  "name": "TetroChainY",
+  "count_pbl": 88,
+  "count_sol": 0,
+  "size_min": [
+    2,
+    12
+  ],
+  "size_max": [
+    17,
+    17
+  ],
+  "count_spec": 17,
+  "shards": [
+    {
+      "file": "TetroChainY_dataset_000.jsonl",
+      "count": 88
+    }
+  ]
+}

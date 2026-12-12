@@ -1,0 +1,24 @@
+{
+  "name": "CastleWall",
+  "count_pbl": 728,
+  "count_sol": 0,
+  "size_min": [
+    2,
+    2
+  ],
+  "size_max": [
+    27,
+    27
+  ],
+  "count_spec": 68,
+  "shards": [
+    {
+      "file": "CastleWall_dataset_000.jsonl",
+      "count": 500
+    },
+    {
+      "file": "CastleWall_dataset_001.jsonl",
+      "count": 228
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Kakuro",
+  "count_pbl": 536,
+  "count_sol": 0,
+  "size_min": [
+    1,
+    1
+  ],
+  "size_max": [
+    31,
+    41
+  ],
+  "count_spec": 38,
+  "shards": [
+    {
+      "file": "Kakuro_dataset_000.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Kakuro_dataset_001.jsonl",
+      "count": 36
+    }
+  ]
+}

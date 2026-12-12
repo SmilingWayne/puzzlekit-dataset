@@ -1,0 +1,24 @@
+{
+  "name": "MidLoop",
+  "count_pbl": 626,
+  "count_sol": 0,
+  "size_min": [
+    3,
+    3
+  ],
+  "size_max": [
+    23,
+    30
+  ],
+  "count_spec": 37,
+  "shards": [
+    {
+      "file": "MidLoop_dataset_000.jsonl",
+      "count": 500
+    },
+    {
+      "file": "MidLoop_dataset_001.jsonl",
+      "count": 126
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Kuromenbun",
+  "count_pbl": 3,
+  "count_sol": 0,
+  "size_min": [
+    7,
+    7
+  ],
+  "size_max": [
+    9,
+    9
+  ],
+  "count_spec": 3,
+  "shards": [
+    {
+      "file": "Kuromenbun_dataset_000.jsonl",
+      "count": 3
+    }
+  ]
+}

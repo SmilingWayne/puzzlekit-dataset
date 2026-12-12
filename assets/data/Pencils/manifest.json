@@ -1,0 +1,20 @@
+{
+  "name": "Pencils",
+  "count_pbl": 386,
+  "count_sol": 0,
+  "size_min": [
+    3,
+    3
+  ],
+  "size_max": [
+    24,
+    24
+  ],
+  "count_spec": 38,
+  "shards": [
+    {
+      "file": "Pencils_dataset_000.jsonl",
+      "count": 386
+    }
+  ]
+}

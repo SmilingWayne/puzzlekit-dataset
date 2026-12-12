@@ -1,0 +1,20 @@
+{
+  "name": "KinKonKan",
+  "count_pbl": 326,
+  "count_sol": 0,
+  "size_min": [
+    1,
+    1
+  ],
+  "size_max": [
+    9,
+    21
+  ],
+  "count_spec": 16,
+  "shards": [
+    {
+      "file": "KinKonKan_dataset_000.jsonl",
+      "count": 326
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "name": "Heyawake",
+  "count_pbl": 12457,
+  "count_sol": 0,
+  "size_min": [
+    1,
+    1
+  ],
+  "size_max": [
+    100,
+    100
+  ],
+  "count_spec": 341,
+  "shards": [
+    {
+      "file": "Heyawake_dataset_000.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Heyawake_dataset_001.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Heyawake_dataset_002.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Heyawake_dataset_003.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Heyawake_dataset_004.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Heyawake_dataset_005.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Heyawake_dataset_006.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Heyawake_dataset_007.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Heyawake_dataset_008.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Heyawake_dataset_009.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Heyawake_dataset_010.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Heyawake_dataset_011.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Heyawake_dataset_012.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Heyawake_dataset_013.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Heyawake_dataset_014.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Heyawake_dataset_015.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Heyawake_dataset_016.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Heyawake_dataset_017.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Heyawake_dataset_018.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Heyawake_dataset_019.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Heyawake_dataset_020.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Heyawake_dataset_021.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Heyawake_dataset_022.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Heyawake_dataset_023.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Heyawake_dataset_024.jsonl",
+      "count": 457
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "MirrorBlock",
+  "count_pbl": 17,
+  "count_sol": 0,
+  "size_min": [
+    4,
+    6
+  ],
+  "size_max": [
+    12,
+    12
+  ],
+  "count_spec": 7,
+  "shards": [
+    {
+      "file": "MirrorBlock_dataset_000.jsonl",
+      "count": 17
+    }
+  ]
+}

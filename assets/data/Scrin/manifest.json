@@ -1,0 +1,20 @@
+{
+  "name": "Scrin",
+  "count_pbl": 108,
+  "count_sol": 0,
+  "size_min": [
+    4,
+    4
+  ],
+  "size_max": [
+    18,
+    18
+  ],
+  "count_spec": 22,
+  "shards": [
+    {
+      "file": "Scrin_dataset_000.jsonl",
+      "count": 108
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "MeanderingNumbers",
+  "count_pbl": 27,
+  "count_sol": 0,
+  "size_min": [
+    4,
+    4
+  ],
+  "size_max": [
+    15,
+    15
+  ],
+  "count_spec": 8,
+  "shards": [
+    {
+      "file": "MeanderingNumbers_dataset_000.jsonl",
+      "count": 27
+    }
+  ]
+}

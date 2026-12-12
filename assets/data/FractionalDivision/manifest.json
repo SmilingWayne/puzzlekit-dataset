@@ -1,0 +1,20 @@
+{
+  "name": "FractionalDivision",
+  "count_pbl": 8,
+  "count_sol": 0,
+  "size_min": [
+    4,
+    3
+  ],
+  "size_max": [
+    8,
+    8
+  ],
+  "count_spec": 5,
+  "shards": [
+    {
+      "file": "FractionalDivision_dataset_000.jsonl",
+      "count": 8
+    }
+  ]
+}

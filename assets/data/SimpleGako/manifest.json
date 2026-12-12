@@ -1,0 +1,20 @@
+{
+  "name": "SimpleGako",
+  "count_pbl": 33,
+  "count_sol": 0,
+  "size_min": [
+    2,
+    4
+  ],
+  "size_max": [
+    6,
+    9
+  ],
+  "count_spec": 8,
+  "shards": [
+    {
+      "file": "SimpleGako_dataset_000.jsonl",
+      "count": 33
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Compass",
+  "count_pbl": 150,
+  "count_sol": 0,
+  "size_min": [
+    3,
+    4
+  ],
+  "size_max": [
+    11,
+    11
+  ],
+  "count_spec": 15,
+  "shards": [
+    {
+      "file": "Compass_dataset_000.jsonl",
+      "count": 150
+    }
+  ]
+}

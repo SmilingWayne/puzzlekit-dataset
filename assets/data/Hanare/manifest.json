@@ -1,0 +1,20 @@
+{
+  "name": "Hanare",
+  "count_pbl": 24,
+  "count_sol": 0,
+  "size_min": [
+    6,
+    6
+  ],
+  "size_max": [
+    13,
+    13
+  ],
+  "count_spec": 6,
+  "shards": [
+    {
+      "file": "Hanare_dataset_000.jsonl",
+      "count": 24
+    }
+  ]
+}

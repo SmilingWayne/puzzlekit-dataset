@@ -1,0 +1,20 @@
+{
+  "name": "Amibo",
+  "count_pbl": 79,
+  "count_sol": 0,
+  "size_min": [
+    2,
+    3
+  ],
+  "size_max": [
+    20,
+    36
+  ],
+  "count_spec": 18,
+  "shards": [
+    {
+      "file": "Amibo_dataset_000.jsonl",
+      "count": 79
+    }
+  ]
+}

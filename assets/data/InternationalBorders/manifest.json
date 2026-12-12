@@ -1,0 +1,20 @@
+{
+  "name": "InternationalBorders",
+  "count_pbl": 59,
+  "count_sol": 0,
+  "size_min": [
+    5,
+    5
+  ],
+  "size_max": [
+    18,
+    18
+  ],
+  "count_spec": 11,
+  "shards": [
+    {
+      "file": "InternationalBorders_dataset_000.jsonl",
+      "count": 59
+    }
+  ]
+}

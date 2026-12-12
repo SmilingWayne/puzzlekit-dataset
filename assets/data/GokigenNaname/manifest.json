@@ -1,0 +1,24 @@
+{
+  "name": "GokigenNaname",
+  "count_pbl": 548,
+  "count_sol": 0,
+  "size_min": [
+    1,
+    1
+  ],
+  "size_max": [
+    25,
+    40
+  ],
+  "count_spec": 30,
+  "shards": [
+    {
+      "file": "GokigenNaname_dataset_000.jsonl",
+      "count": 500
+    },
+    {
+      "file": "GokigenNaname_dataset_001.jsonl",
+      "count": 48
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "NuriUzu",
+  "count_pbl": 31,
+  "count_sol": 0,
+  "size_min": [
+    5,
+    6
+  ],
+  "size_max": [
+    15,
+    15
+  ],
+  "count_spec": 12,
+  "shards": [
+    {
+      "file": "NuriUzu_dataset_000.jsonl",
+      "count": 31
+    }
+  ]
+}

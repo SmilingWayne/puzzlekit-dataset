@@ -1,0 +1,20 @@
+{
+  "name": "Lohkous",
+  "count_pbl": 109,
+  "count_sol": 0,
+  "size_min": [
+    4,
+    4
+  ],
+  "size_max": [
+    21,
+    21
+  ],
+  "count_spec": 21,
+  "shards": [
+    {
+      "file": "Lohkous_dataset_000.jsonl",
+      "count": 109
+    }
+  ]
+}

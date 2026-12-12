@@ -1,0 +1,20 @@
+{
+  "name": "CirclesAndSquares",
+  "count_pbl": 97,
+  "count_sol": 0,
+  "size_min": [
+    5,
+    6
+  ],
+  "size_max": [
+    20,
+    20
+  ],
+  "count_spec": 24,
+  "shards": [
+    {
+      "file": "CirclesAndSquares_dataset_000.jsonl",
+      "count": 97
+    }
+  ]
+}

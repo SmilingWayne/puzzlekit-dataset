@@ -1,0 +1,20 @@
+{
+  "name": "Magnets",
+  "count_pbl": 7,
+  "count_sol": 0,
+  "size_min": [
+    4,
+    5
+  ],
+  "size_max": [
+    8,
+    8
+  ],
+  "count_spec": 5,
+  "shards": [
+    {
+      "file": "Magnets_dataset_000.jsonl",
+      "count": 7
+    }
+  ]
+}

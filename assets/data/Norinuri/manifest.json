@@ -1,0 +1,20 @@
+{
+  "name": "Norinuri",
+  "count_pbl": 74,
+  "count_sol": 0,
+  "size_min": [
+    5,
+    5
+  ],
+  "size_max": [
+    16,
+    16
+  ],
+  "count_spec": 21,
+  "shards": [
+    {
+      "file": "Norinuri_dataset_000.jsonl",
+      "count": 74
+    }
+  ]
+}

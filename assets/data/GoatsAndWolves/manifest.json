@@ -1,0 +1,20 @@
+{
+  "name": "GoatsAndWolves",
+  "count_pbl": 335,
+  "count_sol": 0,
+  "size_min": [
+    5,
+    5
+  ],
+  "size_max": [
+    15,
+    15
+  ],
+  "count_spec": 11,
+  "shards": [
+    {
+      "file": "GoatsAndWolves_dataset_000.jsonl",
+      "count": 335
+    }
+  ]
+}

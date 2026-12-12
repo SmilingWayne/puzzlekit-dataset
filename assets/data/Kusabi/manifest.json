@@ -1,0 +1,20 @@
+{
+  "name": "Kusabi",
+  "count_pbl": 28,
+  "count_sol": 0,
+  "size_min": [
+    5,
+    5
+  ],
+  "size_max": [
+    11,
+    19
+  ],
+  "count_spec": 7,
+  "shards": [
+    {
+      "file": "Kusabi_dataset_000.jsonl",
+      "count": 28
+    }
+  ]
+}

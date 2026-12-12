@@ -1,0 +1,20 @@
+{
+  "name": "Geradeweg",
+  "count_pbl": 171,
+  "count_sol": 0,
+  "size_min": [
+    5,
+    5
+  ],
+  "size_max": [
+    15,
+    15
+  ],
+  "count_spec": 16,
+  "shards": [
+    {
+      "file": "Geradeweg_dataset_000.jsonl",
+      "count": 171
+    }
+  ]
+}

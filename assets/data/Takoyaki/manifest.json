@@ -1,0 +1,20 @@
+{
+  "name": "Takoyaki",
+  "count_pbl": 131,
+  "count_sol": 0,
+  "size_min": [
+    4,
+    3
+  ],
+  "size_max": [
+    15,
+    15
+  ],
+  "count_spec": 25,
+  "shards": [
+    {
+      "file": "Takoyaki_dataset_000.jsonl",
+      "count": 131
+    }
+  ]
+}

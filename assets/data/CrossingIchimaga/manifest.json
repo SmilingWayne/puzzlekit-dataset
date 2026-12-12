@@ -1,0 +1,20 @@
+{
+  "name": "CrossingIchimaga",
+  "count_pbl": 3,
+  "count_sol": 0,
+  "size_min": [
+    8,
+    8
+  ],
+  "size_max": [
+    10,
+    10
+  ],
+  "count_spec": 3,
+  "shards": [
+    {
+      "file": "CrossingIchimaga_dataset_000.jsonl",
+      "count": 3
+    }
+  ]
+}

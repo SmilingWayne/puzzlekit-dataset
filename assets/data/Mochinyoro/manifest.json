@@ -1,0 +1,20 @@
+{
+  "name": "Mochinyoro",
+  "count_pbl": 38,
+  "count_sol": 0,
+  "size_min": [
+    4,
+    4
+  ],
+  "size_max": [
+    17,
+    17
+  ],
+  "count_spec": 14,
+  "shards": [
+    {
+      "file": "Mochinyoro_dataset_000.jsonl",
+      "count": 38
+    }
+  ]
+}

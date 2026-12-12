@@ -1,0 +1,20 @@
+{
+  "name": "AllOrNothing",
+  "count_pbl": 86,
+  "count_sol": 0,
+  "size_min": [
+    3,
+    5
+  ],
+  "size_max": [
+    20,
+    20
+  ],
+  "count_spec": 27,
+  "shards": [
+    {
+      "file": "AllOrNothing_dataset_000.jsonl",
+      "count": 86
+    }
+  ]
+}

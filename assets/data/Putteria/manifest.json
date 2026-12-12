@@ -1,0 +1,20 @@
+{
+  "name": "Putteria",
+  "count_pbl": 128,
+  "count_sol": 0,
+  "size_min": [
+    4,
+    4
+  ],
+  "size_max": [
+    20,
+    15
+  ],
+  "count_spec": 14,
+  "shards": [
+    {
+      "file": "Putteria_dataset_000.jsonl",
+      "count": 128
+    }
+  ]
+}

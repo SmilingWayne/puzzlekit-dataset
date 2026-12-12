@@ -1,0 +1,28 @@
+{
+  "name": "Sudoku",
+  "count_pbl": 1050,
+  "count_sol": 0,
+  "size_min": [
+    1,
+    1
+  ],
+  "size_max": [
+    25,
+    25
+  ],
+  "count_spec": 7,
+  "shards": [
+    {
+      "file": "Sudoku_dataset_000.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Sudoku_dataset_001.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Sudoku_dataset_002.jsonl",
+      "count": 50
+    }
+  ]
+}

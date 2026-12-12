@@ -1,0 +1,20 @@
+{
+  "name": "Alternation",
+  "count_pbl": 16,
+  "count_sol": 0,
+  "size_min": [
+    4,
+    4
+  ],
+  "size_max": [
+    10,
+    10
+  ],
+  "count_spec": 7,
+  "shards": [
+    {
+      "file": "Alternation_dataset_000.jsonl",
+      "count": 16
+    }
+  ]
+}

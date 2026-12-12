@@ -1,0 +1,20 @@
+{
+  "name": "NIKOJI",
+  "count_pbl": 63,
+  "count_sol": 0,
+  "size_min": [
+    3,
+    3
+  ],
+  "size_max": [
+    40,
+    16
+  ],
+  "count_spec": 29,
+  "shards": [
+    {
+      "file": "NIKOJI_dataset_000.jsonl",
+      "count": 63
+    }
+  ]
+}

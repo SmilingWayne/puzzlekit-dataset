@@ -1,0 +1,20 @@
+{
+  "name": "AngleLoop",
+  "count_pbl": 82,
+  "count_sol": 0,
+  "size_min": [
+    1,
+    1
+  ],
+  "size_max": [
+    15,
+    15
+  ],
+  "count_spec": 19,
+  "shards": [
+    {
+      "file": "AngleLoop_dataset_000.jsonl",
+      "count": 82
+    }
+  ]
+}

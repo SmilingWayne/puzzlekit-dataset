@@ -1,0 +1,20 @@
+{
+  "name": "OnsenMeguri",
+  "count_pbl": 115,
+  "count_sol": 0,
+  "size_min": [
+    4,
+    4
+  ],
+  "size_max": [
+    28,
+    28
+  ],
+  "count_spec": 27,
+  "shards": [
+    {
+      "file": "OnsenMeguri_dataset_000.jsonl",
+      "count": 115
+    }
+  ]
+}

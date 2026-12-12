@@ -1,0 +1,24 @@
+{
+  "name": "ReflectLink",
+  "count_pbl": 524,
+  "count_sol": 0,
+  "size_min": [
+    5,
+    5
+  ],
+  "size_max": [
+    20,
+    20
+  ],
+  "count_spec": 23,
+  "shards": [
+    {
+      "file": "ReflectLink_dataset_000.jsonl",
+      "count": 500
+    },
+    {
+      "file": "ReflectLink_dataset_001.jsonl",
+      "count": 24
+    }
+  ]
+}

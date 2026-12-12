@@ -1,0 +1,20 @@
+{
+  "name": "TrainStations",
+  "count_pbl": 23,
+  "count_sol": 0,
+  "size_min": [
+    6,
+    6
+  ],
+  "size_max": [
+    12,
+    16
+  ],
+  "count_spec": 10,
+  "shards": [
+    {
+      "file": "TrainStations_dataset_000.jsonl",
+      "count": 23
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Koburin",
+  "count_pbl": 218,
+  "count_sol": 0,
+  "size_min": [
+    5,
+    5
+  ],
+  "size_max": [
+    16,
+    25
+  ],
+  "count_spec": 26,
+  "shards": [
+    {
+      "file": "Koburin_dataset_000.jsonl",
+      "count": 218
+    }
+  ]
+}

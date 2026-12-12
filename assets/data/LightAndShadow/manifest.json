@@ -1,0 +1,20 @@
+{
+  "name": "LightAndShadow",
+  "count_pbl": 130,
+  "count_sol": 0,
+  "size_min": [
+    4,
+    4
+  ],
+  "size_max": [
+    15,
+    15
+  ],
+  "count_spec": 22,
+  "shards": [
+    {
+      "file": "LightAndShadow_dataset_000.jsonl",
+      "count": 130
+    }
+  ]
+}

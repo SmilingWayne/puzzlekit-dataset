@@ -1,0 +1,20 @@
+{
+  "name": "Pipelink",
+  "count_pbl": 438,
+  "count_sol": 0,
+  "size_min": [
+    2,
+    2
+  ],
+  "size_max": [
+    40,
+    40
+  ],
+  "count_spec": 31,
+  "shards": [
+    {
+      "file": "Pipelink_dataset_000.jsonl",
+      "count": 438
+    }
+  ]
+}

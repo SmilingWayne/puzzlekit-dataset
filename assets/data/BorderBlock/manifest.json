@@ -1,0 +1,20 @@
+{
+  "name": "BorderBlock",
+  "count_pbl": 283,
+  "count_sol": 0,
+  "size_min": [
+    5,
+    5
+  ],
+  "size_max": [
+    30,
+    30
+  ],
+  "count_spec": 13,
+  "shards": [
+    {
+      "file": "BorderBlock_dataset_000.jsonl",
+      "count": 283
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Skyscraper",
+  "count_pbl": 274,
+  "count_sol": 0,
+  "size_min": [
+    3,
+    3
+  ],
+  "size_max": [
+    25,
+    25
+  ],
+  "count_spec": 11,
+  "shards": [
+    {
+      "file": "Skyscraper_dataset_000.jsonl",
+      "count": 274
+    }
+  ]
+}

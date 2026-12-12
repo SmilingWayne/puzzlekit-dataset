@@ -1,0 +1,20 @@
+{
+  "name": "Araf",
+  "count_pbl": 59,
+  "count_sol": 0,
+  "size_min": [
+    2,
+    6
+  ],
+  "size_max": [
+    12,
+    12
+  ],
+  "count_spec": 16,
+  "shards": [
+    {
+      "file": "Araf_dataset_000.jsonl",
+      "count": 59
+    }
+  ]
+}

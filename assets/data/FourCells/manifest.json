@@ -1,0 +1,20 @@
+{
+  "name": "FourCells",
+  "count_pbl": 37,
+  "count_sol": 0,
+  "size_min": [
+    3,
+    4
+  ],
+  "size_max": [
+    16,
+    16
+  ],
+  "count_spec": 12,
+  "shards": [
+    {
+      "file": "FourCells_dataset_000.jsonl",
+      "count": 37
+    }
+  ]
+}

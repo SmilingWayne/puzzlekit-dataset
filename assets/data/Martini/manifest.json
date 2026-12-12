@@ -1,0 +1,20 @@
+{
+  "name": "Martini",
+  "count_pbl": 27,
+  "count_sol": 0,
+  "size_min": [
+    6,
+    6
+  ],
+  "size_max": [
+    13,
+    16
+  ],
+  "count_spec": 8,
+  "shards": [
+    {
+      "file": "Martini_dataset_000.jsonl",
+      "count": 27
+    }
+  ]
+}

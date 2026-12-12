@@ -1,0 +1,28 @@
+{
+  "name": "NoThree",
+  "count_pbl": 1029,
+  "count_sol": 0,
+  "size_min": [
+    2,
+    6
+  ],
+  "size_max": [
+    45,
+    30
+  ],
+  "count_spec": 71,
+  "shards": [
+    {
+      "file": "NoThree_dataset_000.jsonl",
+      "count": 500
+    },
+    {
+      "file": "NoThree_dataset_001.jsonl",
+      "count": 500
+    },
+    {
+      "file": "NoThree_dataset_002.jsonl",
+      "count": 29
+    }
+  ]
+}

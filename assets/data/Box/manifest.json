@@ -1,0 +1,20 @@
+{
+  "name": "Box",
+  "count_pbl": 75,
+  "count_sol": 0,
+  "size_min": [
+    3,
+    3
+  ],
+  "size_max": [
+    10,
+    10
+  ],
+  "count_spec": 12,
+  "shards": [
+    {
+      "file": "Box_dataset_000.jsonl",
+      "count": 75
+    }
+  ]
+}

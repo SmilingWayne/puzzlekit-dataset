@@ -1,0 +1,20 @@
+{
+  "name": "Pentominous",
+  "count_pbl": 231,
+  "count_sol": 0,
+  "size_min": [
+    4,
+    5
+  ],
+  "size_max": [
+    25,
+    25
+  ],
+  "count_spec": 29,
+  "shards": [
+    {
+      "file": "Pentominous_dataset_000.jsonl",
+      "count": 231
+    }
+  ]
+}

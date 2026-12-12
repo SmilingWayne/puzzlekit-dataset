@@ -1,0 +1,20 @@
+{
+  "name": "Minarism",
+  "count_pbl": 64,
+  "count_sol": 0,
+  "size_min": [
+    3,
+    3
+  ],
+  "size_max": [
+    12,
+    12
+  ],
+  "count_spec": 7,
+  "shards": [
+    {
+      "file": "Minarism_dataset_000.jsonl",
+      "count": 64
+    }
+  ]
+}

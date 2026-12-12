@@ -1,0 +1,24 @@
+{
+  "name": "Kurotto",
+  "count_pbl": 586,
+  "count_sol": 0,
+  "size_min": [
+    3,
+    4
+  ],
+  "size_max": [
+    12,
+    21
+  ],
+  "count_spec": 29,
+  "shards": [
+    {
+      "file": "Kurotto_dataset_000.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Kurotto_dataset_001.jsonl",
+      "count": 86
+    }
+  ]
+}

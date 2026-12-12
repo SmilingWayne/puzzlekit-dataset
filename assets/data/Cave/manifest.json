@@ -1,0 +1,24 @@
+{
+  "name": "Cave",
+  "count_pbl": 638,
+  "count_sol": 0,
+  "size_min": [
+    3,
+    5
+  ],
+  "size_max": [
+    18,
+    18
+  ],
+  "count_spec": 24,
+  "shards": [
+    {
+      "file": "Cave_dataset_000.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Cave_dataset_001.jsonl",
+      "count": 138
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "LookAir",
+  "count_pbl": 189,
+  "count_sol": 0,
+  "size_min": [
+    2,
+    8
+  ],
+  "size_max": [
+    200,
+    10
+  ],
+  "count_spec": 32,
+  "shards": [
+    {
+      "file": "LookAir_dataset_000.jsonl",
+      "count": 189
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Aquarium",
+  "count_pbl": 92,
+  "count_sol": 0,
+  "size_min": [
+    4,
+    5
+  ],
+  "size_max": [
+    22,
+    30
+  ],
+  "count_spec": 17,
+  "shards": [
+    {
+      "file": "Aquarium_dataset_000.jsonl",
+      "count": 92
+    }
+  ]
+}

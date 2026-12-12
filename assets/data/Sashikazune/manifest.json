@@ -1,0 +1,20 @@
+{
+  "name": "Sashikazune",
+  "count_pbl": 8,
+  "count_sol": 0,
+  "size_min": [
+    6,
+    6
+  ],
+  "size_max": [
+    10,
+    10
+  ],
+  "count_spec": 5,
+  "shards": [
+    {
+      "file": "Sashikazune_dataset_000.jsonl",
+      "count": 8
+    }
+  ]
+}

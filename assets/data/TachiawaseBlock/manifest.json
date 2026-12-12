@@ -1,0 +1,20 @@
+{
+  "name": "TachiawaseBlock",
+  "count_pbl": 24,
+  "count_sol": 0,
+  "size_min": [
+    6,
+    2
+  ],
+  "size_max": [
+    10,
+    10
+  ],
+  "count_spec": 11,
+  "shards": [
+    {
+      "file": "TachiawaseBlock_dataset_000.jsonl",
+      "count": 24
+    }
+  ]
+}

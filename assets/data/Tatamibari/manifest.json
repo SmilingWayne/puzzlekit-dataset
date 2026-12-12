@@ -1,0 +1,20 @@
+{
+  "name": "Tatamibari",
+  "count_pbl": 245,
+  "count_sol": 0,
+  "size_min": [
+    4,
+    4
+  ],
+  "size_max": [
+    18,
+    18
+  ],
+  "count_spec": 15,
+  "shards": [
+    {
+      "file": "Tatamibari_dataset_000.jsonl",
+      "count": 245
+    }
+  ]
+}

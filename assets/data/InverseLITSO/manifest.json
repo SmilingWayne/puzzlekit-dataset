@@ -1,0 +1,20 @@
+{
+  "name": "InverseLITSO",
+  "count_pbl": 196,
+  "count_sol": 0,
+  "size_min": [
+    4,
+    4
+  ],
+  "size_max": [
+    21,
+    21
+  ],
+  "count_spec": 37,
+  "shards": [
+    {
+      "file": "InverseLITSO_dataset_000.jsonl",
+      "count": 196
+    }
+  ]
+}

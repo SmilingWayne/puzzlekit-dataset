@@ -1,0 +1,20 @@
+{
+  "name": "RingRing",
+  "count_pbl": 412,
+  "count_sol": 0,
+  "size_min": [
+    3,
+    4
+  ],
+  "size_max": [
+    22,
+    22
+  ],
+  "count_spec": 83,
+  "shards": [
+    {
+      "file": "RingRing_dataset_000.jsonl",
+      "count": 412
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Anglers",
+  "count_pbl": 32,
+  "count_sol": 0,
+  "size_min": [
+    4,
+    4
+  ],
+  "size_max": [
+    10,
+    10
+  ],
+  "count_spec": 11,
+  "shards": [
+    {
+      "file": "Anglers_dataset_000.jsonl",
+      "count": 32
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Parquet",
+  "count_pbl": 22,
+  "count_sol": 0,
+  "size_min": [
+    6,
+    6
+  ],
+  "size_max": [
+    16,
+    16
+  ],
+  "count_spec": 9,
+  "shards": [
+    {
+      "file": "Parquet_dataset_000.jsonl",
+      "count": 22
+    }
+  ]
+}

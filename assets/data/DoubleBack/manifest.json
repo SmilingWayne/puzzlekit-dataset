@@ -1,0 +1,20 @@
+{
+  "name": "DoubleBack",
+  "count_pbl": 71,
+  "count_sol": 0,
+  "size_min": [
+    4,
+    4
+  ],
+  "size_max": [
+    23,
+    16
+  ],
+  "count_spec": 16,
+  "shards": [
+    {
+      "file": "DoubleBack_dataset_000.jsonl",
+      "count": 71
+    }
+  ]
+}

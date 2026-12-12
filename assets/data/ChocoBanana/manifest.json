@@ -1,0 +1,28 @@
+{
+  "name": "ChocoBanana",
+  "count_pbl": 1278,
+  "count_sol": 0,
+  "size_min": [
+    2,
+    3
+  ],
+  "size_max": [
+    62,
+    31
+  ],
+  "count_spec": 98,
+  "shards": [
+    {
+      "file": "ChocoBanana_dataset_000.jsonl",
+      "count": 500
+    },
+    {
+      "file": "ChocoBanana_dataset_001.jsonl",
+      "count": 500
+    },
+    {
+      "file": "ChocoBanana_dataset_002.jsonl",
+      "count": 278
+    }
+  ]
+}

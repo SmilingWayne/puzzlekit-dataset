@@ -1,0 +1,24 @@
+{
+  "name": "Icebarn",
+  "count_pbl": 837,
+  "count_sol": 0,
+  "size_min": [
+    1,
+    1
+  ],
+  "size_max": [
+    40,
+    40
+  ],
+  "count_spec": 68,
+  "shards": [
+    {
+      "file": "Icebarn_dataset_000.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Icebarn_dataset_001.jsonl",
+      "count": 337
+    }
+  ]
+}

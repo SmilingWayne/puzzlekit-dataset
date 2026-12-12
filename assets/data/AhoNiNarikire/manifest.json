@@ -1,0 +1,20 @@
+{
+  "name": "AhoNiNarikire",
+  "count_pbl": 25,
+  "count_sol": 0,
+  "size_min": [
+    4,
+    4
+  ],
+  "size_max": [
+    13,
+    13
+  ],
+  "count_spec": 9,
+  "shards": [
+    {
+      "file": "AhoNiNarikire_dataset_000.jsonl",
+      "count": 25
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "SnakeEgg",
+  "count_pbl": 1,
+  "count_sol": 0,
+  "size_min": [
+    6,
+    6
+  ],
+  "size_max": [
+    6,
+    6
+  ],
+  "count_spec": 1,
+  "shards": [
+    {
+      "file": "SnakeEgg_dataset_000.jsonl",
+      "count": 1
+    }
+  ]
+}

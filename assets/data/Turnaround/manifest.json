@@ -1,0 +1,20 @@
+{
+  "name": "Turnaround",
+  "count_pbl": 3,
+  "count_sol": 0,
+  "size_min": [
+    6,
+    6
+  ],
+  "size_max": [
+    10,
+    10
+  ],
+  "count_spec": 3,
+  "shards": [
+    {
+      "file": "Turnaround_dataset_000.jsonl",
+      "count": 3
+    }
+  ]
+}

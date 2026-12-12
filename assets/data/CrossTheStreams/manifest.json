@@ -1,0 +1,20 @@
+{
+  "name": "CrossTheStreams",
+  "count_pbl": 19,
+  "count_sol": 0,
+  "size_min": [
+    5,
+    5
+  ],
+  "size_max": [
+    11,
+    21
+  ],
+  "count_spec": 9,
+  "shards": [
+    {
+      "file": "CrossTheStreams_dataset_000.jsonl",
+      "count": 19
+    }
+  ]
+}

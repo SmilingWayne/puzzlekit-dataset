@@ -1,0 +1,20 @@
+{
+  "name": "MaxiLoop",
+  "count_pbl": 108,
+  "count_sol": 0,
+  "size_min": [
+    2,
+    2
+  ],
+  "size_max": [
+    16,
+    24
+  ],
+  "count_spec": 20,
+  "shards": [
+    {
+      "file": "MaxiLoop_dataset_000.jsonl",
+      "count": 108
+    }
+  ]
+}

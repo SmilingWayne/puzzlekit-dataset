@@ -1,0 +1,20 @@
+{
+  "name": "TateboYokobo",
+  "count_pbl": 219,
+  "count_sol": 0,
+  "size_min": [
+    4,
+    4
+  ],
+  "size_max": [
+    48,
+    29
+  ],
+  "count_spec": 9,
+  "shards": [
+    {
+      "file": "TateboYokobo_dataset_000.jsonl",
+      "count": 219
+    }
+  ]
+}

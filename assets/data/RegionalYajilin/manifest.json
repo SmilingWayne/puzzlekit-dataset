@@ -1,0 +1,24 @@
+{
+  "name": "RegionalYajilin",
+  "count_pbl": 517,
+  "count_sol": 0,
+  "size_min": [
+    7,
+    2
+  ],
+  "size_max": [
+    20,
+    20
+  ],
+  "count_spec": 49,
+  "shards": [
+    {
+      "file": "RegionalYajilin_dataset_000.jsonl",
+      "count": 500
+    },
+    {
+      "file": "RegionalYajilin_dataset_001.jsonl",
+      "count": 17
+    }
+  ]
+}

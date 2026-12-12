@@ -1,0 +1,20 @@
+{
+  "name": "OneRoomOneDoor",
+  "count_pbl": 45,
+  "count_sol": 0,
+  "size_min": [
+    3,
+    4
+  ],
+  "size_max": [
+    23,
+    29
+  ],
+  "count_spec": 17,
+  "shards": [
+    {
+      "file": "OneRoomOneDoor_dataset_000.jsonl",
+      "count": 45
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Tent",
+  "count_pbl": 125,
+  "count_sol": 0,
+  "size_min": [
+    3,
+    3
+  ],
+  "size_max": [
+    17,
+    17
+  ],
+  "count_spec": 17,
+  "shards": [
+    {
+      "file": "Tent_dataset_000.jsonl",
+      "count": 125
+    }
+  ]
+}

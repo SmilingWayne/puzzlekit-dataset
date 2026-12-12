@@ -1,0 +1,24 @@
+{
+  "name": "FiveCells",
+  "count_pbl": 538,
+  "count_sol": 0,
+  "size_min": [
+    3,
+    5
+  ],
+  "size_max": [
+    30,
+    45
+  ],
+  "count_spec": 36,
+  "shards": [
+    {
+      "file": "FiveCells_dataset_000.jsonl",
+      "count": 500
+    },
+    {
+      "file": "FiveCells_dataset_001.jsonl",
+      "count": 38
+    }
+  ]
+}

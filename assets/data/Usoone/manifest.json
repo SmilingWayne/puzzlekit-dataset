@@ -1,0 +1,20 @@
+{
+  "name": "Usoone",
+  "count_pbl": 213,
+  "count_sol": 0,
+  "size_min": [
+    3,
+    3
+  ],
+  "size_max": [
+    22,
+    22
+  ],
+  "count_spec": 19,
+  "shards": [
+    {
+      "file": "Usoone_dataset_000.jsonl",
+      "count": 213
+    }
+  ]
+}

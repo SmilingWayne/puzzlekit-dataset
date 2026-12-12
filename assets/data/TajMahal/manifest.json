@@ -1,0 +1,20 @@
+{
+  "name": "TajMahal",
+  "count_pbl": 19,
+  "count_sol": 0,
+  "size_min": [
+    6,
+    6
+  ],
+  "size_max": [
+    15,
+    15
+  ],
+  "count_spec": 9,
+  "shards": [
+    {
+      "file": "TajMahal_dataset_000.jsonl",
+      "count": 19
+    }
+  ]
+}

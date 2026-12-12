@@ -1,0 +1,20 @@
+{
+  "name": "Myopia",
+  "count_pbl": 35,
+  "count_sol": 0,
+  "size_min": [
+    3,
+    3
+  ],
+  "size_max": [
+    12,
+    12
+  ],
+  "count_spec": 13,
+  "shards": [
+    {
+      "file": "Myopia_dataset_000.jsonl",
+      "count": 35
+    }
+  ]
+}

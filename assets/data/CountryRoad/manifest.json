@@ -1,0 +1,24 @@
+{
+  "name": "CountryRoad",
+  "count_pbl": 663,
+  "count_sol": 0,
+  "size_min": [
+    4,
+    4
+  ],
+  "size_max": [
+    17,
+    21
+  ],
+  "count_spec": 43,
+  "shards": [
+    {
+      "file": "CountryRoad_dataset_000.jsonl",
+      "count": 500
+    },
+    {
+      "file": "CountryRoad_dataset_001.jsonl",
+      "count": 163
+    }
+  ]
+}

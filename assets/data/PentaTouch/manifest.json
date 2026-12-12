@@ -1,0 +1,20 @@
+{
+  "name": "PentaTouch",
+  "count_pbl": 35,
+  "count_sol": 0,
+  "size_min": [
+    6,
+    6
+  ],
+  "size_max": [
+    13,
+    20
+  ],
+  "count_spec": 18,
+  "shards": [
+    {
+      "file": "PentaTouch_dataset_000.jsonl",
+      "count": 35
+    }
+  ]
+}

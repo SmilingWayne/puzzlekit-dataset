@@ -1,0 +1,20 @@
+{
+  "name": "Icelom",
+  "count_pbl": 139,
+  "count_sol": 0,
+  "size_min": [
+    3,
+    3
+  ],
+  "size_max": [
+    14,
+    14
+  ],
+  "count_spec": 30,
+  "shards": [
+    {
+      "file": "Icelom_dataset_000.jsonl",
+      "count": 139
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Hinge",
+  "count_pbl": 40,
+  "count_sol": 0,
+  "size_min": [
+    5,
+    5
+  ],
+  "size_max": [
+    12,
+    14
+  ],
+  "count_spec": 10,
+  "shards": [
+    {
+      "file": "Hinge_dataset_000.jsonl",
+      "count": 40
+    }
+  ]
+}

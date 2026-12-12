@@ -1,0 +1,20 @@
+{
+  "name": "PaintArea",
+  "count_pbl": 268,
+  "count_sol": 0,
+  "size_min": [
+    4,
+    4
+  ],
+  "size_max": [
+    10,
+    18
+  ],
+  "count_spec": 12,
+  "shards": [
+    {
+      "file": "PaintArea_dataset_000.jsonl",
+      "count": 268
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Wagiri",
+  "count_pbl": 173,
+  "count_sol": 0,
+  "size_min": [
+    5,
+    5
+  ],
+  "size_max": [
+    11,
+    10
+  ],
+  "count_spec": 10,
+  "shards": [
+    {
+      "file": "Wagiri_dataset_000.jsonl",
+      "count": 173
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "KeyWest",
+  "count_pbl": 2,
+  "count_sol": 0,
+  "size_min": [
+    6,
+    6
+  ],
+  "size_max": [
+    7,
+    7
+  ],
+  "count_spec": 2,
+  "shards": [
+    {
+      "file": "KeyWest_dataset_000.jsonl",
+      "count": 2
+    }
+  ]
+}
