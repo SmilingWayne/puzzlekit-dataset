@@ -1,6 +1,6 @@
 {
   "name": "FiveCells",
-  "count_pbl": 538,
+  "count_pbl": 654,
   "count_sol": 0,
   "size_min": [
     3,
@@ -10,7 +10,7 @@
     30,
     45
   ],
-  "count_spec": 36,
+  "count_spec": 52,
   "shards": [
     {
       "file": "FiveCells_dataset_000.jsonl",
@@ -18,7 +18,7 @@
     },
     {
       "file": "FiveCells_dataset_001.jsonl",
-      "count": 38
+      "count": 154
     }
   ]
 }
