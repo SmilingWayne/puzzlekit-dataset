@@ -1,0 +1,20 @@
+{
+  "name": "Stitches",
+  "count_pbl": 110,
+  "count_sol": 110,
+  "size_min": [
+    5,
+    5
+  ],
+  "size_max": [
+    15,
+    15
+  ],
+  "count_spec": 6,
+  "shards": [
+    {
+      "file": "Stitches_dataset_000.jsonl",
+      "count": 110
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Kakkuru",
+  "count_pbl": 356,
+  "count_sol": 356,
+  "size_min": [
+    4,
+    4
+  ],
+  "size_max": [
+    9,
+    9
+  ],
+  "count_spec": 6,
+  "shards": [
+    {
+      "file": "Kakkuru_dataset_000.jsonl",
+      "count": 356
+    }
+  ]
+}

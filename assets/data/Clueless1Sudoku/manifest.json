@@ -1,0 +1,20 @@
+{
+  "name": "Clueless1Sudoku",
+  "count_pbl": 29,
+  "count_sol": 29,
+  "size_min": [
+    27,
+    27
+  ],
+  "size_max": [
+    27,
+    27
+  ],
+  "count_spec": 1,
+  "shards": [
+    {
+      "file": "Clueless1Sudoku_dataset_000.jsonl",
+      "count": 29
+    }
+  ]
+}

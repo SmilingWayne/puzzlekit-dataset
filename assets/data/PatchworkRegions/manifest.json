@@ -1,0 +1,20 @@
+{
+  "name": "PatchworkRegions",
+  "count_pbl": 209,
+  "count_sol": 209,
+  "size_min": [
+    10,
+    10
+  ],
+  "size_max": [
+    12,
+    12
+  ],
+  "count_spec": 2,
+  "shards": [
+    {
+      "file": "PatchworkRegions_dataset_000.jsonl",
+      "count": 209
+    }
+  ]
+}

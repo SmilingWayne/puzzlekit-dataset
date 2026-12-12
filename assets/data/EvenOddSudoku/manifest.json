@@ -1,0 +1,20 @@
+{
+  "name": "EvenOddSudoku",
+  "count_pbl": 129,
+  "count_sol": 129,
+  "size_min": [
+    9,
+    9
+  ],
+  "size_max": [
+    9,
+    9
+  ],
+  "count_spec": 1,
+  "shards": [
+    {
+      "file": "EvenOddSudoku_dataset_000.jsonl",
+      "count": 129
+    }
+  ]
+}

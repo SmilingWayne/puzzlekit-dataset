@@ -1,0 +1,20 @@
+{
+  "name": "TerraX",
+  "count_pbl": 80,
+  "count_sol": 80,
+  "size_min": [
+    6,
+    6
+  ],
+  "size_max": [
+    17,
+    17
+  ],
+  "count_spec": 6,
+  "shards": [
+    {
+      "file": "TerraX_dataset_000.jsonl",
+      "count": 80
+    }
+  ]
+}

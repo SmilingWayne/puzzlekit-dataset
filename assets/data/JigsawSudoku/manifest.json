@@ -1,0 +1,24 @@
+{
+  "name": "JigsawSudoku",
+  "count_pbl": 677,
+  "count_sol": 677,
+  "size_min": [
+    4,
+    4
+  ],
+  "size_max": [
+    9,
+    9
+  ],
+  "count_spec": 6,
+  "shards": [
+    {
+      "file": "JigsawSudoku_dataset_000.jsonl",
+      "count": 500
+    },
+    {
+      "file": "JigsawSudoku_dataset_001.jsonl",
+      "count": 177
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Trinairo",
+  "count_pbl": 60,
+  "count_sol": 60,
+  "size_min": [
+    6,
+    6
+  ],
+  "size_max": [
+    12,
+    12
+  ],
+  "count_spec": 3,
+  "shards": [
+    {
+      "file": "Trinairo_dataset_000.jsonl",
+      "count": 60
+    }
+  ]
+}

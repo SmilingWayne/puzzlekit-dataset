@@ -1,0 +1,20 @@
+{
+  "name": "Yajikabe",
+  "count_pbl": 100,
+  "count_sol": 100,
+  "size_min": [
+    6,
+    6
+  ],
+  "size_max": [
+    17,
+    17
+  ],
+  "count_spec": 6,
+  "shards": [
+    {
+      "file": "Yajikabe_dataset_000.jsonl",
+      "count": 100
+    }
+  ]
+}

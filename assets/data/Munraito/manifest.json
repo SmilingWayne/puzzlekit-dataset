@@ -1,0 +1,20 @@
+{
+  "name": "Munraito",
+  "count_pbl": 359,
+  "count_sol": 359,
+  "size_min": [
+    4,
+    4
+  ],
+  "size_max": [
+    12,
+    12
+  ],
+  "count_spec": 8,
+  "shards": [
+    {
+      "file": "Munraito_dataset_000.jsonl",
+      "count": 359
+    }
+  ]
+}

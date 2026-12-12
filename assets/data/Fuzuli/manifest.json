@@ -1,0 +1,20 @@
+{
+  "name": "Fuzuli",
+  "count_pbl": 160,
+  "count_sol": 160,
+  "size_min": [
+    5,
+    5
+  ],
+  "size_max": [
+    8,
+    8
+  ],
+  "count_spec": 3,
+  "shards": [
+    {
+      "file": "Fuzuli_dataset_000.jsonl",
+      "count": 160
+    }
+  ]
+}

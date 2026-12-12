@@ -1,0 +1,24 @@
+{
+  "name": "Hidoku",
+  "count_pbl": 510,
+  "count_sol": 510,
+  "size_min": [
+    6,
+    6
+  ],
+  "size_max": [
+    10,
+    10
+  ],
+  "count_spec": 5,
+  "shards": [
+    {
+      "file": "Hidoku_dataset_000.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Hidoku_dataset_001.jsonl",
+      "count": 10
+    }
+  ]
+}

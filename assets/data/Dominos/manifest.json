@@ -1,0 +1,24 @@
+{
+  "name": "Dominos",
+  "count_pbl": 581,
+  "count_sol": 580,
+  "size_min": [
+    4,
+    5
+  ],
+  "size_max": [
+    31,
+    32
+  ],
+  "count_spec": 8,
+  "shards": [
+    {
+      "file": "Dominos_dataset_000.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Dominos_dataset_001.jsonl",
+      "count": 81
+    }
+  ]
+}

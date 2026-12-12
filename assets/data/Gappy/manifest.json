@@ -1,0 +1,20 @@
+{
+  "name": "Gappy",
+  "count_pbl": 405,
+  "count_sol": 403,
+  "size_min": [
+    10,
+    10
+  ],
+  "size_max": [
+    18,
+    18
+  ],
+  "count_spec": 8,
+  "shards": [
+    {
+      "file": "Gappy_dataset_000.jsonl",
+      "count": 405
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Fobidoshi",
+  "count_pbl": 220,
+  "count_sol": 220,
+  "size_min": [
+    4,
+    4
+  ],
+  "size_max": [
+    12,
+    12
+  ],
+  "count_spec": 8,
+  "shards": [
+    {
+      "file": "Fobidoshi_dataset_000.jsonl",
+      "count": 220
+    }
+  ]
+}

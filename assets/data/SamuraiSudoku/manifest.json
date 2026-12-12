@@ -1,0 +1,20 @@
+{
+  "name": "SamuraiSudoku",
+  "count_pbl": 270,
+  "count_sol": 270,
+  "size_min": [
+    21,
+    21
+  ],
+  "size_max": [
+    21,
+    21
+  ],
+  "count_spec": 1,
+  "shards": [
+    {
+      "file": "SamuraiSudoku_dataset_000.jsonl",
+      "count": 270
+    }
+  ]
+}

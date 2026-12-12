@@ -1,0 +1,20 @@
+{
+  "name": "ButterflySudoku",
+  "count_pbl": 75,
+  "count_sol": 75,
+  "size_min": [
+    12,
+    12
+  ],
+  "size_max": [
+    12,
+    12
+  ],
+  "count_spec": 1,
+  "shards": [
+    {
+      "file": "ButterflySudoku_dataset_000.jsonl",
+      "count": 75
+    }
+  ]
+}

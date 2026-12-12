@@ -1,7 +1,7 @@
 {
   "name": "LITS",
-  "count_pbl": 6534,
-  "count_sol": 401,
+  "count_pbl": 6543,
+  "count_sol": 410,
   "size_min": [
     1,
     4
@@ -10,7 +10,7 @@
     100,
     100
   ],
-  "count_spec": 231,
+  "count_spec": 232,
   "shards": [
     {
       "file": "LITS_dataset_000.jsonl",
@@ -66,7 +66,7 @@
     },
     {
       "file": "LITS_dataset_013.jsonl",
-      "count": 34
+      "count": 43
     }
   ]
 }

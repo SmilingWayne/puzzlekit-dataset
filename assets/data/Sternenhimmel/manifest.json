@@ -1,0 +1,20 @@
+{
+  "name": "Sternenhimmel",
+  "count_pbl": 187,
+  "count_sol": 187,
+  "size_min": [
+    7,
+    7
+  ],
+  "size_max": [
+    17,
+    17
+  ],
+  "count_spec": 8,
+  "shards": [
+    {
+      "file": "Sternenhimmel_dataset_000.jsonl",
+      "count": 187
+    }
+  ]
+}

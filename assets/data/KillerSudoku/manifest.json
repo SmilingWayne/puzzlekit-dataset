@@ -1,0 +1,24 @@
+{
+  "name": "KillerSudoku",
+  "count_pbl": 809,
+  "count_sol": 809,
+  "size_min": [
+    4,
+    4
+  ],
+  "size_max": [
+    9,
+    9
+  ],
+  "count_spec": 3,
+  "shards": [
+    {
+      "file": "KillerSudoku_dataset_000.jsonl",
+      "count": 500
+    },
+    {
+      "file": "KillerSudoku_dataset_001.jsonl",
+      "count": 309
+    }
+  ]
+}

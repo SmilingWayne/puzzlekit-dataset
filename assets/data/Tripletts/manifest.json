@@ -1,0 +1,20 @@
+{
+  "name": "Tripletts",
+  "count_pbl": 190,
+  "count_sol": 190,
+  "size_min": [
+    3,
+    4
+  ],
+  "size_max": [
+    10,
+    12
+  ],
+  "count_spec": 6,
+  "shards": [
+    {
+      "file": "Tripletts_dataset_000.jsonl",
+      "count": 190
+    }
+  ]
+}

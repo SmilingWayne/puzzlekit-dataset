@@ -1,0 +1,20 @@
+{
+  "name": "SkyscraperSudoku",
+  "count_pbl": 50,
+  "count_sol": 50,
+  "size_min": [
+    9,
+    9
+  ],
+  "size_max": [
+    9,
+    9
+  ],
+  "count_spec": 1,
+  "shards": [
+    {
+      "file": "SkyscraperSudoku_dataset_000.jsonl",
+      "count": 50
+    }
+  ]
+}

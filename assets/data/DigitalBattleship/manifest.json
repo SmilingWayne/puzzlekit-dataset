@@ -1,0 +1,20 @@
+{
+  "name": "DigitalBattleship",
+  "count_pbl": 80,
+  "count_sol": 80,
+  "size_min": [
+    6,
+    6
+  ],
+  "size_max": [
+    12,
+    12
+  ],
+  "count_spec": 4,
+  "shards": [
+    {
+      "file": "DigitalBattleship_dataset_000.jsonl",
+      "count": 80
+    }
+  ]
+}

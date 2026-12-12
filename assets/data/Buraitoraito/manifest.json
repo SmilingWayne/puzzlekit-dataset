@@ -1,0 +1,20 @@
+{
+  "name": "Buraitoraito",
+  "count_pbl": 101,
+  "count_sol": 100,
+  "size_min": [
+    6,
+    6
+  ],
+  "size_max": [
+    15,
+    15
+  ],
+  "count_spec": 7,
+  "shards": [
+    {
+      "file": "Buraitoraito_dataset_000.jsonl",
+      "count": 101
+    }
+  ]
+}

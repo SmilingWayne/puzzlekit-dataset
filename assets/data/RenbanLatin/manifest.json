@@ -1,0 +1,20 @@
+{
+  "name": "RenbanLatin",
+  "count_pbl": 150,
+  "count_sol": 150,
+  "size_min": [
+    6,
+    6
+  ],
+  "size_max": [
+    9,
+    9
+  ],
+  "count_spec": 4,
+  "shards": [
+    {
+      "file": "RenbanLatin_dataset_000.jsonl",
+      "count": 150
+    }
+  ]
+}
