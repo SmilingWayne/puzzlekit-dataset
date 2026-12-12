@@ -1,0 +1,20 @@
+{
+  "name": "UsoTatami",
+  "count_pbl": 20,
+  "count_sol": 0,
+  "size_min": [
+    4,
+    4
+  ],
+  "size_max": [
+    8,
+    8
+  ],
+  "count_spec": 5,
+  "shards": [
+    {
+      "file": "UsoTatami_dataset_000.jsonl",
+      "count": 20
+    }
+  ]
+}

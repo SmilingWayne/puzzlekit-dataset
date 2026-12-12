@@ -1,0 +1,20 @@
+{
+  "name": "Kropki",
+  "count_pbl": 161,
+  "count_sol": 0,
+  "size_min": [
+    1,
+    4
+  ],
+  "size_max": [
+    29,
+    29
+  ],
+  "count_spec": 16,
+  "shards": [
+    {
+      "file": "Kropki_dataset_000.jsonl",
+      "count": 161
+    }
+  ]
+}

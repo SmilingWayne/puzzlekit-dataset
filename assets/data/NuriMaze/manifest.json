@@ -1,0 +1,28 @@
+{
+  "name": "NuriMaze",
+  "count_pbl": 1152,
+  "count_sol": 0,
+  "size_min": [
+    1,
+    1
+  ],
+  "size_max": [
+    100,
+    100
+  ],
+  "count_spec": 78,
+  "shards": [
+    {
+      "file": "NuriMaze_dataset_000.jsonl",
+      "count": 500
+    },
+    {
+      "file": "NuriMaze_dataset_001.jsonl",
+      "count": 500
+    },
+    {
+      "file": "NuriMaze_dataset_002.jsonl",
+      "count": 152
+    }
+  ]
+}

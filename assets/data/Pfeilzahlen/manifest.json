@@ -1,0 +1,20 @@
+{
+  "name": "Pfeilzahlen",
+  "count_pbl": 358,
+  "count_sol": 357,
+  "size_min": [
+    5,
+    5
+  ],
+  "size_max": [
+    10,
+    10
+  ],
+  "count_spec": 6,
+  "shards": [
+    {
+      "file": "Pfeilzahlen_dataset_000.jsonl",
+      "count": 358
+    }
+  ]
+}

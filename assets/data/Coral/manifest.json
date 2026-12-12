@@ -1,0 +1,20 @@
+{
+  "name": "Coral",
+  "count_pbl": 31,
+  "count_sol": 0,
+  "size_min": [
+    5,
+    5
+  ],
+  "size_max": [
+    11,
+    11
+  ],
+  "count_spec": 6,
+  "shards": [
+    {
+      "file": "Coral_dataset_000.jsonl",
+      "count": 31
+    }
+  ]
+}

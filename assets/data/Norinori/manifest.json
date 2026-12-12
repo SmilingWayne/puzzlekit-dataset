@@ -1,0 +1,32 @@
+{
+  "name": "Norinori",
+  "count_pbl": 1665,
+  "count_sol": 0,
+  "size_min": [
+    2,
+    1
+  ],
+  "size_max": [
+    100,
+    100
+  ],
+  "count_spec": 108,
+  "shards": [
+    {
+      "file": "Norinori_dataset_000.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Norinori_dataset_001.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Norinori_dataset_002.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Norinori_dataset_003.jsonl",
+      "count": 165
+    }
+  ]
+}

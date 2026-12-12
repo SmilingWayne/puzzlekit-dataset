@@ -1,0 +1,20 @@
+{
+  "name": "DiffNeighbors",
+  "count_pbl": 140,
+  "count_sol": 140,
+  "size_min": [
+    8,
+    8
+  ],
+  "size_max": [
+    15,
+    15
+  ],
+  "count_spec": 4,
+  "shards": [
+    {
+      "file": "DiffNeighbors_dataset_000.jsonl",
+      "count": 140
+    }
+  ]
+}

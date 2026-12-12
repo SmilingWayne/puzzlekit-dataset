@@ -1,0 +1,20 @@
+{
+  "name": "Roma",
+  "count_pbl": 42,
+  "count_sol": 0,
+  "size_min": [
+    4,
+    4
+  ],
+  "size_max": [
+    10,
+    10
+  ],
+  "count_spec": 11,
+  "shards": [
+    {
+      "file": "Roma_dataset_000.jsonl",
+      "count": 42
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Shirokuro",
+  "count_pbl": 159,
+  "count_sol": 0,
+  "size_min": [
+    3,
+    3
+  ],
+  "size_max": [
+    17,
+    17
+  ],
+  "count_spec": 17,
+  "shards": [
+    {
+      "file": "Shirokuro_dataset_000.jsonl",
+      "count": 159
+    }
+  ]
+}

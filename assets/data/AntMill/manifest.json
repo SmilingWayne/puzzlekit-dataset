@@ -1,0 +1,20 @@
+{
+  "name": "AntMill",
+  "count_pbl": 33,
+  "count_sol": 0,
+  "size_min": [
+    5,
+    5
+  ],
+  "size_max": [
+    12,
+    22
+  ],
+  "count_spec": 14,
+  "shards": [
+    {
+      "file": "AntMill_dataset_000.jsonl",
+      "count": 33
+    }
+  ]
+}

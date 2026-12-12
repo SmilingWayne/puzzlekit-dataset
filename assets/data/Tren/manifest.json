@@ -1,0 +1,20 @@
+{
+  "name": "Tren",
+  "count_pbl": 27,
+  "count_sol": 0,
+  "size_min": [
+    4,
+    4
+  ],
+  "size_max": [
+    10,
+    13
+  ],
+  "count_spec": 11,
+  "shards": [
+    {
+      "file": "Tren_dataset_000.jsonl",
+      "count": 27
+    }
+  ]
+}

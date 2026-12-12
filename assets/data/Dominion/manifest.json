@@ -1,0 +1,20 @@
+{
+  "name": "Dominion",
+  "count_pbl": 90,
+  "count_sol": 0,
+  "size_min": [
+    5,
+    5
+  ],
+  "size_max": [
+    16,
+    17
+  ],
+  "count_spec": 26,
+  "shards": [
+    {
+      "file": "Dominion_dataset_000.jsonl",
+      "count": 90
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Mosaic",
+  "count_pbl": 165,
+  "count_sol": 104,
+  "size_min": [
+    15,
+    15
+  ],
+  "size_max": [
+    118,
+    100
+  ],
+  "count_spec": 21,
+  "shards": [
+    {
+      "file": "Mosaic_dataset_000.jsonl",
+      "count": 165
+    }
+  ]
+}

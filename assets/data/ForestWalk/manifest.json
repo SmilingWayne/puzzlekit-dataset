@@ -1,0 +1,20 @@
+{
+  "name": "ForestWalk",
+  "count_pbl": 4,
+  "count_sol": 0,
+  "size_min": [
+    5,
+    5
+  ],
+  "size_max": [
+    10,
+    10
+  ],
+  "count_spec": 4,
+  "shards": [
+    {
+      "file": "ForestWalk_dataset_000.jsonl",
+      "count": 4
+    }
+  ]
+}

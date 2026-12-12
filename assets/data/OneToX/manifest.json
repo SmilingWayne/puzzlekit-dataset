@@ -1,0 +1,20 @@
+{
+  "name": "OneToX",
+  "count_pbl": 58,
+  "count_sol": 58,
+  "size_min": [
+    6,
+    6
+  ],
+  "size_max": [
+    10,
+    10
+  ],
+  "count_spec": 3,
+  "shards": [
+    {
+      "file": "OneToX_dataset_000.jsonl",
+      "count": 58
+    }
+  ]
+}

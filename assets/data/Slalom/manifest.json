@@ -1,0 +1,28 @@
+{
+  "name": "Slalom",
+  "count_pbl": 1178,
+  "count_sol": 0,
+  "size_min": [
+    3,
+    3
+  ],
+  "size_max": [
+    97,
+    141
+  ],
+  "count_spec": 91,
+  "shards": [
+    {
+      "file": "Slalom_dataset_000.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Slalom_dataset_001.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Slalom_dataset_002.jsonl",
+      "count": 178
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "RailPool",
+  "count_pbl": 88,
+  "count_sol": 0,
+  "size_min": [
+    4,
+    4
+  ],
+  "size_max": [
+    200,
+    5
+  ],
+  "count_spec": 23,
+  "shards": [
+    {
+      "file": "RailPool_dataset_000.jsonl",
+      "count": 88
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Linesweeper",
+  "count_pbl": 310,
+  "count_sol": 310,
+  "size_min": [
+    4,
+    4
+  ],
+  "size_max": [
+    16,
+    16
+  ],
+  "count_spec": 16,
+  "shards": [
+    {
+      "file": "Linesweeper_dataset_000.jsonl",
+      "count": 310
+    }
+  ]
+}

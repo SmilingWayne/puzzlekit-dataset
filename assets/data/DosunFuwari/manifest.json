@@ -1,0 +1,20 @@
+{
+  "name": "DosunFuwari",
+  "count_pbl": 135,
+  "count_sol": 0,
+  "size_min": [
+    4,
+    4
+  ],
+  "size_max": [
+    18,
+    18
+  ],
+  "count_spec": 23,
+  "shards": [
+    {
+      "file": "DosunFuwari_dataset_000.jsonl",
+      "count": 135
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Goishi",
+  "count_pbl": 28,
+  "count_sol": 0,
+  "size_min": [
+    4,
+    3
+  ],
+  "size_max": [
+    14,
+    13
+  ],
+  "count_spec": 19,
+  "shards": [
+    {
+      "file": "Goishi_dataset_000.jsonl",
+      "count": 28
+    }
+  ]
+}

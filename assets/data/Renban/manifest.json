@@ -1,0 +1,20 @@
+{
+  "name": "Renban",
+  "count_pbl": 30,
+  "count_sol": 0,
+  "size_min": [
+    3,
+    3
+  ],
+  "size_max": [
+    15,
+    13
+  ],
+  "count_spec": 9,
+  "shards": [
+    {
+      "file": "Renban_dataset_000.jsonl",
+      "count": 30
+    }
+  ]
+}

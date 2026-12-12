@@ -1,0 +1,20 @@
+{
+  "name": "SquareO",
+  "count_pbl": 120,
+  "count_sol": 80,
+  "size_min": [
+    3,
+    3
+  ],
+  "size_max": [
+    15,
+    15
+  ],
+  "count_spec": 4,
+  "shards": [
+    {
+      "file": "SquareO_dataset_000.jsonl",
+      "count": 120
+    }
+  ]
+}

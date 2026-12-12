@@ -1,0 +1,20 @@
+{
+  "name": "ReturnHome",
+  "count_pbl": 139,
+  "count_sol": 0,
+  "size_min": [
+    3,
+    1
+  ],
+  "size_max": [
+    19,
+    19
+  ],
+  "count_spec": 50,
+  "shards": [
+    {
+      "file": "ReturnHome_dataset_000.jsonl",
+      "count": 139
+    }
+  ]
+}

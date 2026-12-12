@@ -1,0 +1,20 @@
+{
+  "name": "HeyaBon",
+  "count_pbl": 18,
+  "count_sol": 0,
+  "size_min": [
+    5,
+    5
+  ],
+  "size_max": [
+    45,
+    31
+  ],
+  "count_spec": 9,
+  "shards": [
+    {
+      "file": "HeyaBon_dataset_000.jsonl",
+      "count": 18
+    }
+  ]
+}

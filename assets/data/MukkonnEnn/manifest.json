@@ -1,0 +1,20 @@
+{
+  "name": "MukkonnEnn",
+  "count_pbl": 34,
+  "count_sol": 0,
+  "size_min": [
+    4,
+    6
+  ],
+  "size_max": [
+    12,
+    12
+  ],
+  "count_spec": 12,
+  "shards": [
+    {
+      "file": "MukkonnEnn_dataset_000.jsonl",
+      "count": 34
+    }
+  ]
+}

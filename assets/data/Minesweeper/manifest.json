@@ -1,0 +1,24 @@
+{
+  "name": "Minesweeper",
+  "count_pbl": 774,
+  "count_sol": 360,
+  "size_min": [
+    2,
+    3
+  ],
+  "size_max": [
+    14,
+    24
+  ],
+  "count_spec": 28,
+  "shards": [
+    {
+      "file": "Minesweeper_dataset_000.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Minesweeper_dataset_001.jsonl",
+      "count": 274
+    }
+  ]
+}

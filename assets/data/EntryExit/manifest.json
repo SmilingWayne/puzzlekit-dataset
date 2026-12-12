@@ -1,0 +1,20 @@
+{
+  "name": "EntryExit",
+  "count_pbl": 170,
+  "count_sol": 170,
+  "size_min": [
+    8,
+    8
+  ],
+  "size_max": [
+    16,
+    16
+  ],
+  "count_spec": 5,
+  "shards": [
+    {
+      "file": "EntryExit_dataset_000.jsonl",
+      "count": 170
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Evolmino",
+  "count_pbl": 414,
+  "count_sol": 0,
+  "size_min": [
+    2,
+    3
+  ],
+  "size_max": [
+    43,
+    47
+  ],
+  "count_spec": 50,
+  "shards": [
+    {
+      "file": "Evolmino_dataset_000.jsonl",
+      "count": 414
+    }
+  ]
+}

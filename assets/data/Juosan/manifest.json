@@ -1,0 +1,20 @@
+{
+  "name": "Juosan",
+  "count_pbl": 119,
+  "count_sol": 0,
+  "size_min": [
+    5,
+    5
+  ],
+  "size_max": [
+    30,
+    45
+  ],
+  "count_spec": 24,
+  "shards": [
+    {
+      "file": "Juosan_dataset_000.jsonl",
+      "count": 119
+    }
+  ]
+}

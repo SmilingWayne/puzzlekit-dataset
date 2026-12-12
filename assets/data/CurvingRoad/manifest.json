@@ -1,0 +1,20 @@
+{
+  "name": "CurvingRoad",
+  "count_pbl": 190,
+  "count_sol": 0,
+  "size_min": [
+    8,
+    8
+  ],
+  "size_max": [
+    14,
+    14
+  ],
+  "count_spec": 4,
+  "shards": [
+    {
+      "file": "CurvingRoad_dataset_000.jsonl",
+      "count": 190
+    }
+  ]
+}

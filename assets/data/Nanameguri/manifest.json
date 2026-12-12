@@ -1,0 +1,20 @@
+{
+  "name": "Nanameguri",
+  "count_pbl": 127,
+  "count_sol": 0,
+  "size_min": [
+    4,
+    5
+  ],
+  "size_max": [
+    21,
+    35
+  ],
+  "count_spec": 29,
+  "shards": [
+    {
+      "file": "Nanameguri_dataset_000.jsonl",
+      "count": 127
+    }
+  ]
+}

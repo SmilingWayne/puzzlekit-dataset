@@ -1,0 +1,20 @@
+{
+  "name": "Akichiwake",
+  "count_pbl": 142,
+  "count_sol": 0,
+  "size_min": [
+    5,
+    5
+  ],
+  "size_max": [
+    30,
+    29
+  ],
+  "count_spec": 28,
+  "shards": [
+    {
+      "file": "Akichiwake_dataset_000.jsonl",
+      "count": 142
+    }
+  ]
+}

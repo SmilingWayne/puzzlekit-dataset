@@ -1,0 +1,20 @@
+{
+  "name": "Rekuto",
+  "count_pbl": 220,
+  "count_sol": 220,
+  "size_min": [
+    8,
+    8
+  ],
+  "size_max": [
+    14,
+    14
+  ],
+  "count_spec": 6,
+  "shards": [
+    {
+      "file": "Rekuto_dataset_000.jsonl",
+      "count": 220
+    }
+  ]
+}

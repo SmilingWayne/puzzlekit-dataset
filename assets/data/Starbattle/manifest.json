@@ -1,0 +1,24 @@
+{
+  "name": "Starbattle",
+  "count_pbl": 859,
+  "count_sol": 15,
+  "size_min": [
+    4,
+    4
+  ],
+  "size_max": [
+    40,
+    40
+  ],
+  "count_spec": 21,
+  "shards": [
+    {
+      "file": "Starbattle_dataset_000.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Starbattle_dataset_001.jsonl",
+      "count": 359
+    }
+  ]
+}

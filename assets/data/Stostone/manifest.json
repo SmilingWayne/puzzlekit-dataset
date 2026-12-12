@@ -1,0 +1,20 @@
+{
+  "name": "Stostone",
+  "count_pbl": 446,
+  "count_sol": 0,
+  "size_min": [
+    2,
+    2
+  ],
+  "size_max": [
+    30,
+    45
+  ],
+  "count_spec": 43,
+  "shards": [
+    {
+      "file": "Stostone_dataset_000.jsonl",
+      "count": 446
+    }
+  ]
+}

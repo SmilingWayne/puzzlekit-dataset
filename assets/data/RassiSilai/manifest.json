@@ -1,0 +1,20 @@
+{
+  "name": "RassiSilai",
+  "count_pbl": 88,
+  "count_sol": 0,
+  "size_min": [
+    4,
+    5
+  ],
+  "size_max": [
+    15,
+    13
+  ],
+  "count_spec": 16,
+  "shards": [
+    {
+      "file": "RassiSilai_dataset_000.jsonl",
+      "count": 88
+    }
+  ]
+}

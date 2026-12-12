@@ -1,0 +1,20 @@
+{
+  "name": "Thermometer",
+  "count_pbl": 250,
+  "count_sol": 250,
+  "size_min": [
+    6,
+    6
+  ],
+  "size_max": [
+    10,
+    10
+  ],
+  "count_spec": 3,
+  "shards": [
+    {
+      "file": "Thermometer_dataset_000.jsonl",
+      "count": 250
+    }
+  ]
+}

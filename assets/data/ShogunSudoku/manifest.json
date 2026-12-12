@@ -1,0 +1,20 @@
+{
+  "name": "ShogunSudoku",
+  "count_pbl": 90,
+  "count_sol": 90,
+  "size_min": [
+    21,
+    45
+  ],
+  "size_max": [
+    21,
+    45
+  ],
+  "count_spec": 1,
+  "shards": [
+    {
+      "file": "ShogunSudoku_dataset_000.jsonl",
+      "count": 90
+    }
+  ]
+}

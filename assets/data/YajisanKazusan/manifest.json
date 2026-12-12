@@ -1,0 +1,24 @@
+{
+  "name": "YajisanKazusan",
+  "count_pbl": 643,
+  "count_sol": 0,
+  "size_min": [
+    2,
+    2
+  ],
+  "size_max": [
+    45,
+    31
+  ],
+  "count_spec": 37,
+  "shards": [
+    {
+      "file": "YajisanKazusan_dataset_000.jsonl",
+      "count": 500
+    },
+    {
+      "file": "YajisanKazusan_dataset_001.jsonl",
+      "count": 143
+    }
+  ]
+}

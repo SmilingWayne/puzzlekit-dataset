@@ -1,0 +1,28 @@
+{
+  "name": "HotaruBeam",
+  "count_pbl": 1385,
+  "count_sol": 0,
+  "size_min": [
+    2,
+    4
+  ],
+  "size_max": [
+    38,
+    76
+  ],
+  "count_spec": 46,
+  "shards": [
+    {
+      "file": "HotaruBeam_dataset_000.jsonl",
+      "count": 500
+    },
+    {
+      "file": "HotaruBeam_dataset_001.jsonl",
+      "count": 500
+    },
+    {
+      "file": "HotaruBeam_dataset_002.jsonl",
+      "count": 385
+    }
+  ]
+}

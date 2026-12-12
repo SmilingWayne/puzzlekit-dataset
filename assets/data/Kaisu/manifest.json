@@ -1,0 +1,20 @@
+{
+  "name": "Kaisu",
+  "count_pbl": 36,
+  "count_sol": 0,
+  "size_min": [
+    5,
+    5
+  ],
+  "size_max": [
+    15,
+    15
+  ],
+  "count_spec": 13,
+  "shards": [
+    {
+      "file": "Kaisu_dataset_000.jsonl",
+      "count": 36
+    }
+  ]
+}

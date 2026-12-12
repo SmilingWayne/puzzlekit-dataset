@@ -1,0 +1,20 @@
+{
+  "name": "LoopSpecial",
+  "count_pbl": 52,
+  "count_sol": 0,
+  "size_min": [
+    5,
+    5
+  ],
+  "size_max": [
+    12,
+    15
+  ],
+  "count_spec": 12,
+  "shards": [
+    {
+      "file": "LoopSpecial_dataset_000.jsonl",
+      "count": 52
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Gattai8Sudoku",
+  "count_pbl": 120,
+  "count_sol": 120,
+  "size_min": [
+    21,
+    33
+  ],
+  "size_max": [
+    21,
+    33
+  ],
+  "count_spec": 1,
+  "shards": [
+    {
+      "file": "Gattai8Sudoku_dataset_000.jsonl",
+      "count": 120
+    }
+  ]
+}

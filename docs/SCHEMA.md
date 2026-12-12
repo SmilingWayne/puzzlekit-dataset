@@ -1,78 +1,95 @@
-# Dataset JSON Schema
+# PuzzleKit text layouts
 
-Canonical storage for puzzle instances under `assets/data/{PuzzleName}/`.
+See [JSONL_SPEC.md](JSONL_SPEC.md) for the record fields. The following layouts describe `pk-text` problems. A non-null solution uses the corresponding genre’s text conventions. Original tokens and region labels are significant.
 
-Preferred layout is numbered shards only:
+The header starts with rows and columns. Keep any additional rule parameters. Read one whitespace-separated row per line. A dash usually marks an empty clue. The two most common layouts are a single grid and a clue grid followed by region labels.
 
-| File | Role |
-|------|------|
-| `{PuzzleName}_dataset_YYY.json` | Canonical shards. 500 cases per file. `YYY` is a zero-padded index starting at `000`. |
-| `{PuzzleName}_dataset.json` | Leftover legacy monolith. Optional during migration; delete after that puzzle is split. Daily ingest never writes this file. |
+| Genre or family | Layout details |
+|---|---|
+| Shingoki | Grid of `-`, black pearls `bN` and white pearls `wN`. The number is the length clue. |
+| LITS, Starbattle, CountryRoad | Preserve cutouts (`@` or `#`) in the partition. Starbattle includes stars per unit in the header. CountryRoad starts with a clue grid. |
+| Minesweeper | Header includes total mines. Preserve `#` holes. |
+| JigsawSudoku, KillerSudoku, KenKen, PatchworkRegions, RenbanLatin | Clues followed by a region grid. Keep operation suffixes in KenKen. |
+| Box, Gappy | Top and left clue lists. Missing Box sums remain `-`. |
+| Magnets | Positive and negative column counts, then positive and negative row counts, then given cells and tile IDs. An `x` on a tile means a given neutral magnet. |
+| Skyscraper | Maximum height and optional diagonal flag in header. Four margins and optional cell clues. |
+| TennerGrid | Playable grid followed by column sums. The final row is excluded from the header height. |
+| Mathrax | Grid followed by the interior intersections, one fewer row and column. |
+| Thermometer | Two margins and a grid of thermometer IDs with position suffixes. |
 
-`count` / `count_sol` on a file describe **that file**, not the whole puzzle. Tools that need a corpus total union all shards (and a leftover monolith if present) in memory.
+The [layout registry](../migration/text.cjs) groups every migrated source by shape. [Genre mapping](migration/genres.tsv) gives destination directory names.
 
-Daily scrape writes **only** shard files on the `ingest/daily` branch. Canonical `main` receives those cases through `python -m ingest promote`, not by merging the branch or checking out shard files.
+## Formats
 
-## File-level object
+### Margin Clues
 
-| Field | Type | Required | Description |
-|-------|------|----------|-------------|
-| `name` | string | yes | PascalCase puzzle name (`Masyu`, `Slitherlink`, …) |
-| `count` | integer | yes | Number of cases in `data` |
-| `count_sol` | integer | yes | Cases with non-empty `solution` |
-| `data` | object | yes | Map of case id → case record |
+For puzzles like ABCEndView, Gappy etc, we have margin clues.
 
-After cleaning, ingest, or promote, `count` must equal `len(data)` and `count_sol` must match cases with solutions. Empty `solution` is allowed (pending a later solver); those cases count in `count` but not `count_sol`.
+They are represented following the order of **Top -> Bottom -> Left -> Right**.
 
-## Case record
+Each margin reads from left to right (horizontal ones) or from top to bottom (vertical ones). Empty clues indicated by `-`.
 
-| Field | Type | Required | Description |
-|-------|------|----------|-------------|
-| `problem` | string | yes | Multi-line dataset text (line 1: `rows cols`, then grid/clues) |
-| `solution` | string | yes* | Same layout family as `problem`; may be empty only while pending solve |
-| `source` | string | no | Original provenance URL (e.g. janko.at page). New puzz.link ingest may leave empty. |
-| `info` | string | no | Reserved metadata (`""` or JSON string) |
-| `fetched_at` | string | no | ISO-8601 timestamp on daily shards |
-| `puzzlink_url` | string | no | Community puzz.link URL when known or derivable |
+| Puzzle                                                                                            | Repr                                                              |
+| :------------------------------------------------------------------------------------------------ | :---------------------------------------------------------------- |
+| <img src="https://cdn.jsdelivr.net/gh/SmilingWayne/picsrepo/20260602170406202.png" width="250" /> | 6 6 d<br>- a c a c -<br>- d a c a -<br>- d c d c -<br>- a d c d - |
 
-### Daily shard case ids
+### Grid Clues
 
-`{rows}x{cols}_{seq:04d}_{site_ref}`
+Indicating trivial clues on the grid. Empty clues indicated by `-`.
 
-- `{rows}x{cols}` comes from the `problem` header, not the site `?size=` catalog bucket
-- `{seq}` counts up **per size** inside that puzzle's shards
-- `{site_ref}` is the site Puzzle ID, or a daily-special date (`YYYY-MM-DD`), or `N` when there is no site identifier
+| Puzzle                                                                                            | Repr                                                                             |
+| :------------------------------------------------------------------------------------------------ | :------------------------------------------------------------------------------- |
+| <img src="https://cdn.jsdelivr.net/gh/SmilingWayne/picsrepo/20260602171850833.png" width="250" /> | 6 6<br>- - - - - 1<br>1 - - 1 - -<br>- - 3 - - 2<br>3 - - - - - -<br>3 - 3 - 0 0 |
 
-Examples: `8x8_0001_5483926`, `30x30_0003_2026-08-12`, `5x6_1222_N`.
 
-Daily ingest skips a case when the normalized `problem` already exists in any shard **or** in a leftover `{Puzzle}_dataset.json`.
+### Regional Division
 
-### Promote (append-only import)
+For puzzles with regions, i.e., Aqre, Heyawake, regions are indicated via numbers or characters, each representing one region.
 
-`python -m ingest promote` copies already-formed cases into the destination corpus:
+| Puzzle                                                                                            | Repr                                                                                                                                                                                    |
+| :------------------------------------------------------------------------------------------------ | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| <img src="https://cdn.jsdelivr.net/gh/SmilingWayne/picsrepo/20260602171320356.png" width="270" /> | 6 6<br>4 - - 1 - -<br>- - - - - -<br>- - - - - -<br>4 - - 4 - -<br>- - - - - -<br>- - - - - -<br>1 1 1 2 2 2<br>1 1 1 2 2 2<br>1 1 1 2 2 2<br>3 3 3 4 4 4<br>3 3 3 4 4 4<br>3 3 3 4 4 4 |
 
-```bash
-python -m ingest promote --from-ref origin/ingest/daily          # dry-run
-python -m ingest promote --source /path/to/repo-or-assets/data
-python -m ingest promote --from-ref origin/ingest/daily --write --stats
-```
+### Priority
 
-- Default is dry-run. `--write` appends new cases onto the last shard (roll a new `_YYY` at 500). Earlier shards stay byte-identical.
-- If the destination still has only a leftover `{Puzzle}_dataset.json`, promote splits it once, then appends.
-- A puzzle that exists only in the source (e.g. Tapa) creates `{Puzzle}_dataset_000.json`.
-- Dedup: normalized `problem`, then `puzzlink_url` / `source` URLs that contain `puzz.link/p?`. Destination records are never updated (no filling empty solutions).
-- Case ids: keep the source id; suffix `_1` on collision.
-- Do **not** `git merge ingest/daily` into `main`. Do **not** `git checkout origin/ingest/daily -- assets/data/...` — shard numbering on the two branches may diverge; alignment is by problem fingerprint.
+🏅 Margin Clues > 🥈 Grid Clues > 🥉 Regional Division.
 
-### Conventions
 
-- **Do not** replace `problem` / `solution` text with a puzz.link URL. URLs are pointers; text is the solver-facing canonical body.
-- **janko cases**: keep existing `source` and `problem` / `solution`; add `puzzlink_url` when encodable.
-- **puzz.link ingest (pilot)**: set `puzzlink_url`; `source` may remain `""` until provenance is curated.
-- **Pilot ingest**: default `--limit 200` on first run; use `--limit 0` for full catalog after review.
-- **Dedup**: prefer `puzzlink_url` equality, then normalized `problem` text. Promote uses exact problem text (not region isomorphism).
+### Special Grid Clues
 
-## Masyu text format
+#### Black/White Circle
+
+`w` (lower case) for **w**hite, `b` for **b**lack.
+
+| Puzzle                                                                                            | Repr                                                                                          |
+| :------------------------------------------------------------------------------------------------ | :-------------------------------------------------------------------------------------------- |
+| <img src="https://cdn.jsdelivr.net/gh/SmilingWayne/picsrepo/20260602172735565.png" width="270" /> | 6 6<br>- - - - - -<br>w b - - - -<br>- - - w b -<br>- w w - - -<br>- - - - w w<br>- - - - - - |
+
+#### Direction
+
+Mostly appear in solution representation. `nsew` method: `n`: **n**orth, `s`: **s**outh, `e`: **e**ast, `w`: **w**est. **No restrictions on the order**.
+
+| Puzzle(solution)                                                                                            | Repr                                                                                          |
+| :------------------------------------------------------------------------------------------------ | :-------------------------------------------------------------------------------------------- |
+| <img src="https://cdn.jsdelivr.net/gh/SmilingWayne/picsrepo/20260602173001535.png" width="270" /> | 6 6<br>es ew ew sw es sw<br>ns es ew nw ns ns<br>ns ns es ew nw ns<br>ns ns ns es sw ns<br>ns en nw ns ns ns<br>en ew ew nw en nw |
+
+#### Walls
+
+Often appear in both problem & solution representation.
+
+Each cell is represented by a 4-bit binary number. **From right to left, the bits correspond to: left, down, right, top edges**.
+
+A bit is set to 1 if the corresponding edge is connected, 0 otherwise.
+
+Example:
+- 13 (binary 1101): left, right, and top edges are connected.
+- 6 (binary 0110): down and right edges are connected.
+
+| Puzzle(solution)                                                                                            | Repr                                                                                          |
+| :------------------------------------------------------------------------------------------------ | :-------------------------------------------------------------------------------------------- |
+| <img src="https://cdn.jsdelivr.net/gh/SmilingWayne/picsrepo/20260602173931538.png" width="300" /> | 5 5<br>11 10 8 12 13<br>9 14 1 0 6<br>5 9 6 1 12<br>1 2 8 0 6<br>7 11 2 2 14 |
+
+## Historical Masyu text format
 
 **Problem** — `rows cols` header, then `rows` lines of space-separated tokens:
 
@@ -97,7 +114,7 @@ ns ns - - ns ns
 ...
 ```
 
-## Slitherlink text format
+## Historical Slitherlink text format
 
 **Problem** — `rows cols` header, then `rows` lines of space-separated tokens:
 

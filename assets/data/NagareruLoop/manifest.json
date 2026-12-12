@@ -1,0 +1,20 @@
+{
+  "name": "NagareruLoop",
+  "count_pbl": 251,
+  "count_sol": 0,
+  "size_min": [
+    6,
+    6
+  ],
+  "size_max": [
+    31,
+    45
+  ],
+  "count_spec": 36,
+  "shards": [
+    {
+      "file": "NagareruLoop_dataset_000.jsonl",
+      "count": 251
+    }
+  ]
+}

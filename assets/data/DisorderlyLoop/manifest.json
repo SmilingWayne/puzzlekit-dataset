@@ -1,0 +1,20 @@
+{
+  "name": "DisorderlyLoop",
+  "count_pbl": 20,
+  "count_sol": 0,
+  "size_min": [
+    5,
+    5
+  ],
+  "size_max": [
+    26,
+    26
+  ],
+  "count_spec": 10,
+  "shards": [
+    {
+      "file": "DisorderlyLoop_dataset_000.jsonl",
+      "count": 20
+    }
+  ]
+}

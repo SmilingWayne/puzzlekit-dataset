@@ -1,0 +1,20 @@
+{
+  "name": "Wafusuma",
+  "count_pbl": 12,
+  "count_sol": 0,
+  "size_min": [
+    6,
+    6
+  ],
+  "size_max": [
+    8,
+    14
+  ],
+  "count_spec": 6,
+  "shards": [
+    {
+      "file": "Wafusuma_dataset_000.jsonl",
+      "count": 12
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Tontonbeya",
+  "count_pbl": 67,
+  "count_sol": 0,
+  "size_min": [
+    3,
+    4
+  ],
+  "size_max": [
+    17,
+    21
+  ],
+  "count_spec": 18,
+  "shards": [
+    {
+      "file": "Tontonbeya_dataset_000.jsonl",
+      "count": 67
+    }
+  ]
+}

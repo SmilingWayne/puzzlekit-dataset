@@ -1,0 +1,28 @@
+{
+  "name": "Kuromasu",
+  "count_pbl": 1260,
+  "count_sol": 0,
+  "size_min": [
+    2,
+    3
+  ],
+  "size_max": [
+    31,
+    45
+  ],
+  "count_spec": 36,
+  "shards": [
+    {
+      "file": "Kuromasu_dataset_000.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Kuromasu_dataset_001.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Kuromasu_dataset_002.jsonl",
+      "count": 260
+    }
+  ]
+}

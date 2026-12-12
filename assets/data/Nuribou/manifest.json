@@ -1,0 +1,20 @@
+{
+  "name": "Nuribou",
+  "count_pbl": 238,
+  "count_sol": 0,
+  "size_min": [
+    5,
+    5
+  ],
+  "size_max": [
+    15,
+    20
+  ],
+  "count_spec": 18,
+  "shards": [
+    {
+      "file": "Nuribou_dataset_000.jsonl",
+      "count": 238
+    }
+  ]
+}

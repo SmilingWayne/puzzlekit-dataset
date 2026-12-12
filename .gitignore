@@ -164,3 +164,8 @@ node_modules/
 
 # Local clones / reference trees, not part of this repo
 integrations/
+
+/target/
+!assets/data/*/*_dataset_*.jsonl
+
+ingest/reports/

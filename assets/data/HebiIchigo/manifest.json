@@ -1,0 +1,24 @@
+{
+  "name": "HebiIchigo",
+  "count_pbl": 638,
+  "count_sol": 0,
+  "size_min": [
+    4,
+    3
+  ],
+  "size_max": [
+    19,
+    69
+  ],
+  "count_spec": 54,
+  "shards": [
+    {
+      "file": "HebiIchigo_dataset_000.jsonl",
+      "count": 500
+    },
+    {
+      "file": "HebiIchigo_dataset_001.jsonl",
+      "count": 138
+    }
+  ]
+}

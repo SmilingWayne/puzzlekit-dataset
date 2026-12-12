@@ -1,0 +1,20 @@
+{
+  "name": "Hakoiri",
+  "count_pbl": 193,
+  "count_sol": 0,
+  "size_min": [
+    3,
+    3
+  ],
+  "size_max": [
+    9,
+    19
+  ],
+  "count_spec": 10,
+  "shards": [
+    {
+      "file": "Hakoiri_dataset_000.jsonl",
+      "count": 193
+    }
+  ]
+}

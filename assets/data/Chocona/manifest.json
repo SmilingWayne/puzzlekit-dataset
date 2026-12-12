@@ -1,0 +1,20 @@
+{
+  "name": "Chocona",
+  "count_pbl": 423,
+  "count_sol": 0,
+  "size_min": [
+    5,
+    5
+  ],
+  "size_max": [
+    25,
+    25
+  ],
+  "count_spec": 24,
+  "shards": [
+    {
+      "file": "Chocona_dataset_000.jsonl",
+      "count": 423
+    }
+  ]
+}

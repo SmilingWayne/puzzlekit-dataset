@@ -1,0 +1,20 @@
+{
+  "name": "MirroringTile",
+  "count_pbl": 38,
+  "count_sol": 0,
+  "size_min": [
+    5,
+    5
+  ],
+  "size_max": [
+    7,
+    16
+  ],
+  "count_spec": 11,
+  "shards": [
+    {
+      "file": "MirroringTile_dataset_000.jsonl",
+      "count": 38
+    }
+  ]
+}

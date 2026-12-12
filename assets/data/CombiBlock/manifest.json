@@ -1,0 +1,20 @@
+{
+  "name": "CombiBlock",
+  "count_pbl": 156,
+  "count_sol": 0,
+  "size_min": [
+    6,
+    6
+  ],
+  "size_max": [
+    12,
+    21
+  ],
+  "count_spec": 13,
+  "shards": [
+    {
+      "file": "CombiBlock_dataset_000.jsonl",
+      "count": 156
+    }
+  ]
+}

@@ -1,0 +1,224 @@
+{
+  "name": "Yajilin",
+  "count_pbl": 25690,
+  "count_sol": 0,
+  "size_min": [
+    1,
+    1
+  ],
+  "size_max": [
+    44,
+    66
+  ],
+  "count_spec": 373,
+  "shards": [
+    {
+      "file": "Yajilin_dataset_000.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Yajilin_dataset_001.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Yajilin_dataset_002.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Yajilin_dataset_003.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Yajilin_dataset_004.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Yajilin_dataset_005.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Yajilin_dataset_006.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Yajilin_dataset_007.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Yajilin_dataset_008.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Yajilin_dataset_009.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Yajilin_dataset_010.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Yajilin_dataset_011.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Yajilin_dataset_012.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Yajilin_dataset_013.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Yajilin_dataset_014.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Yajilin_dataset_015.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Yajilin_dataset_016.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Yajilin_dataset_017.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Yajilin_dataset_018.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Yajilin_dataset_019.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Yajilin_dataset_020.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Yajilin_dataset_021.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Yajilin_dataset_022.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Yajilin_dataset_023.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Yajilin_dataset_024.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Yajilin_dataset_025.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Yajilin_dataset_026.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Yajilin_dataset_027.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Yajilin_dataset_028.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Yajilin_dataset_029.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Yajilin_dataset_030.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Yajilin_dataset_031.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Yajilin_dataset_032.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Yajilin_dataset_033.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Yajilin_dataset_034.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Yajilin_dataset_035.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Yajilin_dataset_036.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Yajilin_dataset_037.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Yajilin_dataset_038.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Yajilin_dataset_039.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Yajilin_dataset_040.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Yajilin_dataset_041.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Yajilin_dataset_042.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Yajilin_dataset_043.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Yajilin_dataset_044.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Yajilin_dataset_045.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Yajilin_dataset_046.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Yajilin_dataset_047.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Yajilin_dataset_048.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Yajilin_dataset_049.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Yajilin_dataset_050.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Yajilin_dataset_051.jsonl",
+      "count": 190
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Aqre",
+  "count_pbl": 751,
+  "count_sol": 0,
+  "size_min": [
+    1,
+    9
+  ],
+  "size_max": [
+    33,
+    23
+  ],
+  "count_spec": 78,
+  "shards": [
+    {
+      "file": "Aqre_dataset_000.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Aqre_dataset_001.jsonl",
+      "count": 251
+    }
+  ]
+}

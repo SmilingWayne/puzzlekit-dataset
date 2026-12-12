@@ -1,0 +1,28 @@
+{
+  "name": "Ayeheya",
+  "count_pbl": 1358,
+  "count_sol": 0,
+  "size_min": [
+    3,
+    3
+  ],
+  "size_max": [
+    31,
+    45
+  ],
+  "count_spec": 107,
+  "shards": [
+    {
+      "file": "Ayeheya_dataset_000.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Ayeheya_dataset_001.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Ayeheya_dataset_002.jsonl",
+      "count": 358
+    }
+  ]
+}

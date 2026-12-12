@@ -1,0 +1,32 @@
+{
+  "name": "Hitori",
+  "count_pbl": 1621,
+  "count_sol": 0,
+  "size_min": [
+    1,
+    1
+  ],
+  "size_max": [
+    65,
+    65
+  ],
+  "count_spec": 24,
+  "shards": [
+    {
+      "file": "Hitori_dataset_000.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Hitori_dataset_001.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Hitori_dataset_002.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Hitori_dataset_003.jsonl",
+      "count": 121
+    }
+  ]
+}

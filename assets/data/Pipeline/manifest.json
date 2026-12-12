@@ -1,0 +1,20 @@
+{
+  "name": "Pipeline",
+  "count_pbl": 349,
+  "count_sol": 349,
+  "size_min": [
+    5,
+    5
+  ],
+  "size_max": [
+    20,
+    20
+  ],
+  "count_spec": 8,
+  "shards": [
+    {
+      "file": "Pipeline_dataset_000.jsonl",
+      "count": 349
+    }
+  ]
+}

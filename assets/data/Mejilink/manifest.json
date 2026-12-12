@@ -1,0 +1,20 @@
+{
+  "name": "Mejilink",
+  "count_pbl": 50,
+  "count_sol": 0,
+  "size_min": [
+    4,
+    4
+  ],
+  "size_max": [
+    29,
+    21
+  ],
+  "count_spec": 18,
+  "shards": [
+    {
+      "file": "Mejilink_dataset_000.jsonl",
+      "count": 50
+    }
+  ]
+}

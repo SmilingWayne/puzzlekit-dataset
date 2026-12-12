@@ -1,0 +1,88 @@
+{
+  "name": "Slitherlink",
+  "count_pbl": 8614,
+  "count_sol": 5875,
+  "size_min": [
+    1,
+    1
+  ],
+  "size_max": [
+    100,
+    100
+  ],
+  "count_spec": 242,
+  "shards": [
+    {
+      "file": "Slitherlink_dataset_000.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Slitherlink_dataset_001.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Slitherlink_dataset_002.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Slitherlink_dataset_003.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Slitherlink_dataset_004.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Slitherlink_dataset_005.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Slitherlink_dataset_006.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Slitherlink_dataset_007.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Slitherlink_dataset_008.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Slitherlink_dataset_009.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Slitherlink_dataset_010.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Slitherlink_dataset_011.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Slitherlink_dataset_012.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Slitherlink_dataset_013.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Slitherlink_dataset_014.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Slitherlink_dataset_015.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Slitherlink_dataset_016.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Slitherlink_dataset_017.jsonl",
+      "count": 114
+    }
+  ]
+}

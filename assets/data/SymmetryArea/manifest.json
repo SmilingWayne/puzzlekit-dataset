@@ -1,0 +1,20 @@
+{
+  "name": "SymmetryArea",
+  "count_pbl": 67,
+  "count_sol": 0,
+  "size_min": [
+    3,
+    3
+  ],
+  "size_max": [
+    21,
+    20
+  ],
+  "count_spec": 14,
+  "shards": [
+    {
+      "file": "SymmetryArea_dataset_000.jsonl",
+      "count": 67
+    }
+  ]
+}

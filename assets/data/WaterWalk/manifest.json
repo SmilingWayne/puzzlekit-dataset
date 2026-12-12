@@ -1,0 +1,20 @@
+{
+  "name": "WaterWalk",
+  "count_pbl": 81,
+  "count_sol": 0,
+  "size_min": [
+    5,
+    5
+  ],
+  "size_max": [
+    14,
+    14
+  ],
+  "count_spec": 18,
+  "shards": [
+    {
+      "file": "WaterWalk_dataset_000.jsonl",
+      "count": 81
+    }
+  ]
+}

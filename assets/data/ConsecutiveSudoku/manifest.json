@@ -1,0 +1,20 @@
+{
+  "name": "ConsecutiveSudoku",
+  "count_pbl": 211,
+  "count_sol": 211,
+  "size_min": [
+    5,
+    5
+  ],
+  "size_max": [
+    9,
+    9
+  ],
+  "count_spec": 5,
+  "shards": [
+    {
+      "file": "ConsecutiveSudoku_dataset_000.jsonl",
+      "count": 211
+    }
+  ]
+}

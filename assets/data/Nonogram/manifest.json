@@ -1,0 +1,36 @@
+{
+  "name": "Nonogram",
+  "count_pbl": 2484,
+  "count_sol": 0,
+  "size_min": [
+    3,
+    3
+  ],
+  "size_max": [
+    40,
+    55
+  ],
+  "count_spec": 69,
+  "shards": [
+    {
+      "file": "Nonogram_dataset_000.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Nonogram_dataset_001.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Nonogram_dataset_002.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Nonogram_dataset_003.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Nonogram_dataset_004.jsonl",
+      "count": 484
+    }
+  ]
+}

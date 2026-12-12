@@ -1,0 +1,20 @@
+{
+  "name": "BalloonBox",
+  "count_pbl": 2,
+  "count_sol": 0,
+  "size_min": [
+    10,
+    10
+  ],
+  "size_max": [
+    14,
+    14
+  ],
+  "count_spec": 2,
+  "shards": [
+    {
+      "file": "BalloonBox_dataset_000.jsonl",
+      "count": 2
+    }
+  ]
+}

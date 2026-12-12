@@ -1,0 +1,56 @@
+{
+  "name": "Nurikabe",
+  "count_pbl": 4570,
+  "count_sol": 0,
+  "size_min": [
+    1,
+    1
+  ],
+  "size_max": [
+    45,
+    70
+  ],
+  "count_spec": 173,
+  "shards": [
+    {
+      "file": "Nurikabe_dataset_000.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Nurikabe_dataset_001.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Nurikabe_dataset_002.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Nurikabe_dataset_003.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Nurikabe_dataset_004.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Nurikabe_dataset_005.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Nurikabe_dataset_006.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Nurikabe_dataset_007.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Nurikabe_dataset_008.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Nurikabe_dataset_009.jsonl",
+      "count": 70
+    }
+  ]
+}

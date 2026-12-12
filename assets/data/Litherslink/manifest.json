@@ -1,0 +1,20 @@
+{
+  "name": "Litherslink",
+  "count_pbl": 76,
+  "count_sol": 0,
+  "size_min": [
+    2,
+    3
+  ],
+  "size_max": [
+    9,
+    19
+  ],
+  "count_spec": 19,
+  "shards": [
+    {
+      "file": "Litherslink_dataset_000.jsonl",
+      "count": 76
+    }
+  ]
+}

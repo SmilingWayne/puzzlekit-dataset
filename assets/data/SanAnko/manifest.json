@@ -1,0 +1,20 @@
+{
+  "name": "SanAnko",
+  "count_pbl": 3,
+  "count_sol": 0,
+  "size_min": [
+    6,
+    6
+  ],
+  "size_max": [
+    11,
+    11
+  ],
+  "count_spec": 2,
+  "shards": [
+    {
+      "file": "SanAnko_dataset_000.jsonl",
+      "count": 3
+    }
+  ]
+}

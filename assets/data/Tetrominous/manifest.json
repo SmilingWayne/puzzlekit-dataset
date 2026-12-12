@@ -1,0 +1,20 @@
+{
+  "name": "Tetrominous",
+  "count_pbl": 20,
+  "count_sol": 0,
+  "size_min": [
+    4,
+    4
+  ],
+  "size_max": [
+    16,
+    16
+  ],
+  "count_spec": 14,
+  "shards": [
+    {
+      "file": "Tetrominous_dataset_000.jsonl",
+      "count": 20
+    }
+  ]
+}

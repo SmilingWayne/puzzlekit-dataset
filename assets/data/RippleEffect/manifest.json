@@ -1,0 +1,24 @@
+{
+  "name": "RippleEffect",
+  "count_pbl": 979,
+  "count_sol": 0,
+  "size_min": [
+    1,
+    9
+  ],
+  "size_max": [
+    30,
+    45
+  ],
+  "count_spec": 45,
+  "shards": [
+    {
+      "file": "RippleEffect_dataset_000.jsonl",
+      "count": 500
+    },
+    {
+      "file": "RippleEffect_dataset_001.jsonl",
+      "count": 479
+    }
+  ]
+}

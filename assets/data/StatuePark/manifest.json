@@ -1,0 +1,20 @@
+{
+  "name": "StatuePark",
+  "count_pbl": 233,
+  "count_sol": 0,
+  "size_min": [
+    5,
+    5
+  ],
+  "size_max": [
+    54,
+    54
+  ],
+  "count_spec": 34,
+  "shards": [
+    {
+      "file": "StatuePark_dataset_000.jsonl",
+      "count": 233
+    }
+  ]
+}

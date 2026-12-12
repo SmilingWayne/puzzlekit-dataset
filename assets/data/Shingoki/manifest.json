@@ -1,0 +1,52 @@
+{
+  "name": "Shingoki",
+  "count_pbl": 4293,
+  "count_sol": 103,
+  "size_min": [
+    6,
+    6
+  ],
+  "size_max": [
+    41,
+    41
+  ],
+  "count_spec": 9,
+  "shards": [
+    {
+      "file": "Shingoki_dataset_000.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Shingoki_dataset_001.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Shingoki_dataset_002.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Shingoki_dataset_003.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Shingoki_dataset_004.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Shingoki_dataset_005.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Shingoki_dataset_006.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Shingoki_dataset_007.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Shingoki_dataset_008.jsonl",
+      "count": 293
+    }
+  ]
+}

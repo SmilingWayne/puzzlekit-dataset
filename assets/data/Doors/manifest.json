@@ -1,0 +1,20 @@
+{
+  "name": "Doors",
+  "count_pbl": 270,
+  "count_sol": 270,
+  "size_min": [
+    5,
+    5
+  ],
+  "size_max": [
+    12,
+    12
+  ],
+  "count_spec": 7,
+  "shards": [
+    {
+      "file": "Doors_dataset_000.jsonl",
+      "count": 270
+    }
+  ]
+}

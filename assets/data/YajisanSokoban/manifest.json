@@ -1,0 +1,20 @@
+{
+  "name": "YajisanSokoban",
+  "count_pbl": 45,
+  "count_sol": 0,
+  "size_min": [
+    1,
+    2
+  ],
+  "size_max": [
+    9,
+    13
+  ],
+  "count_spec": 12,
+  "shards": [
+    {
+      "file": "YajisanSokoban_dataset_000.jsonl",
+      "count": 45
+    }
+  ]
+}

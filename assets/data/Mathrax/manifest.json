@@ -1,0 +1,20 @@
+{
+  "name": "Mathrax",
+  "count_pbl": 175,
+  "count_sol": 175,
+  "size_min": [
+    5,
+    5
+  ],
+  "size_max": [
+    9,
+    9
+  ],
+  "count_spec": 5,
+  "shards": [
+    {
+      "file": "Mathrax_dataset_000.jsonl",
+      "count": 175
+    }
+  ]
+}

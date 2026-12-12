@@ -1,0 +1,20 @@
+{
+  "name": "Kuroclone",
+  "count_pbl": 106,
+  "count_sol": 0,
+  "size_min": [
+    5,
+    5
+  ],
+  "size_max": [
+    15,
+    15
+  ],
+  "count_spec": 11,
+  "shards": [
+    {
+      "file": "Kuroclone_dataset_000.jsonl",
+      "count": 106
+    }
+  ]
+}

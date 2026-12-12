@@ -1,0 +1,20 @@
+{
+  "name": "Makaro",
+  "count_pbl": 230,
+  "count_sol": 0,
+  "size_min": [
+    3,
+    3
+  ],
+  "size_max": [
+    12,
+    21
+  ],
+  "count_spec": 11,
+  "shards": [
+    {
+      "file": "Makaro_dataset_000.jsonl",
+      "count": 230
+    }
+  ]
+}

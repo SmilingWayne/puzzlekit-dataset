@@ -1,0 +1,20 @@
+{
+  "name": "Bonsan",
+  "count_pbl": 45,
+  "count_sol": 0,
+  "size_min": [
+    2,
+    3
+  ],
+  "size_max": [
+    15,
+    15
+  ],
+  "count_spec": 13,
+  "shards": [
+    {
+      "file": "Bonsan_dataset_000.jsonl",
+      "count": 45
+    }
+  ]
+}

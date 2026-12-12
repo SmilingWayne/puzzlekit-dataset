@@ -1,0 +1,20 @@
+{
+  "name": "DotchiLoop",
+  "count_pbl": 105,
+  "count_sol": 0,
+  "size_min": [
+    6,
+    6
+  ],
+  "size_max": [
+    17,
+    17
+  ],
+  "count_spec": 13,
+  "shards": [
+    {
+      "file": "DotchiLoop_dataset_000.jsonl",
+      "count": 105
+    }
+  ]
+}

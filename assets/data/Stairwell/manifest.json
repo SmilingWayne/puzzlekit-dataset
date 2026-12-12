@@ -1,0 +1,20 @@
+{
+  "name": "Stairwell",
+  "count_pbl": 27,
+  "count_sol": 0,
+  "size_min": [
+    5,
+    4
+  ],
+  "size_max": [
+    13,
+    14
+  ],
+  "count_spec": 12,
+  "shards": [
+    {
+      "file": "Stairwell_dataset_000.jsonl",
+      "count": 27
+    }
+  ]
+}

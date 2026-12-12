@@ -1,0 +1,20 @@
+{
+  "name": "FireWalk",
+  "count_pbl": 3,
+  "count_sol": 0,
+  "size_min": [
+    8,
+    8
+  ],
+  "size_max": [
+    11,
+    11
+  ],
+  "count_spec": 3,
+  "shards": [
+    {
+      "file": "FireWalk_dataset_000.jsonl",
+      "count": 3
+    }
+  ]
+}

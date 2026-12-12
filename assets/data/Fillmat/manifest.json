@@ -1,0 +1,20 @@
+{
+  "name": "Fillmat",
+  "count_pbl": 34,
+  "count_sol": 0,
+  "size_min": [
+    3,
+    3
+  ],
+  "size_max": [
+    12,
+    21
+  ],
+  "count_spec": 14,
+  "shards": [
+    {
+      "file": "Fillmat_dataset_000.jsonl",
+      "count": 34
+    }
+  ]
+}

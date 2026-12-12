@@ -1,0 +1,20 @@
+{
+  "name": "Pentopia",
+  "count_pbl": 49,
+  "count_sol": 0,
+  "size_min": [
+    4,
+    4
+  ],
+  "size_max": [
+    35,
+    35
+  ],
+  "count_spec": 18,
+  "shards": [
+    {
+      "file": "Pentopia_dataset_000.jsonl",
+      "count": 49
+    }
+  ]
+}

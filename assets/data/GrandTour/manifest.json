@@ -1,0 +1,20 @@
+{
+  "name": "GrandTour",
+  "count_pbl": 350,
+  "count_sol": 350,
+  "size_min": [
+    5,
+    5
+  ],
+  "size_max": [
+    15,
+    15
+  ],
+  "count_spec": 6,
+  "shards": [
+    {
+      "file": "GrandTour_dataset_000.jsonl",
+      "count": 350
+    }
+  ]
+}

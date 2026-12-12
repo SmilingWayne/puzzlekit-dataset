@@ -1,0 +1,20 @@
+{
+  "name": "Heteromino",
+  "count_pbl": 194,
+  "count_sol": 0,
+  "size_min": [
+    4,
+    4
+  ],
+  "size_max": [
+    25,
+    25
+  ],
+  "count_spec": 53,
+  "shards": [
+    {
+      "file": "Heteromino_dataset_000.jsonl",
+      "count": 194
+    }
+  ]
+}

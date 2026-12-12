@@ -1,0 +1,20 @@
+{
+  "name": "Context",
+  "count_pbl": 81,
+  "count_sol": 0,
+  "size_min": [
+    2,
+    5
+  ],
+  "size_max": [
+    16,
+    16
+  ],
+  "count_spec": 14,
+  "shards": [
+    {
+      "file": "Context_dataset_000.jsonl",
+      "count": 81
+    }
+  ]
+}

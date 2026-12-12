@@ -1,0 +1,20 @@
+{
+  "name": "TapaLikeLoop",
+  "count_pbl": 198,
+  "count_sol": 0,
+  "size_min": [
+    4,
+    4
+  ],
+  "size_max": [
+    100,
+    10
+  ],
+  "count_spec": 41,
+  "shards": [
+    {
+      "file": "TapaLikeLoop_dataset_000.jsonl",
+      "count": 198
+    }
+  ]
+}

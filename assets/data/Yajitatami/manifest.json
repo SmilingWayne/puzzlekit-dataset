@@ -1,0 +1,20 @@
+{
+  "name": "Yajitatami",
+  "count_pbl": 37,
+  "count_sol": 0,
+  "size_min": [
+    4,
+    4
+  ],
+  "size_max": [
+    18,
+    18
+  ],
+  "count_spec": 8,
+  "shards": [
+    {
+      "file": "Yajitatami_dataset_000.jsonl",
+      "count": 37
+    }
+  ]
+}

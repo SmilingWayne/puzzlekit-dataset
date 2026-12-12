@@ -1,0 +1,20 @@
+{
+  "name": "CocktailLamp",
+  "count_pbl": 134,
+  "count_sol": 0,
+  "size_min": [
+    5,
+    5
+  ],
+  "size_max": [
+    17,
+    35
+  ],
+  "count_spec": 23,
+  "shards": [
+    {
+      "file": "CocktailLamp_dataset_000.jsonl",
+      "count": 134
+    }
+  ]
+}

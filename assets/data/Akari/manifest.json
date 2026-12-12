@@ -1,0 +1,64 @@
+{
+  "name": "Akari",
+  "count_pbl": 5950,
+  "count_sol": 0,
+  "size_min": [
+    1,
+    1
+  ],
+  "size_max": [
+    112,
+    137
+  ],
+  "count_spec": 369,
+  "shards": [
+    {
+      "file": "Akari_dataset_000.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Akari_dataset_001.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Akari_dataset_002.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Akari_dataset_003.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Akari_dataset_004.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Akari_dataset_005.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Akari_dataset_006.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Akari_dataset_007.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Akari_dataset_008.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Akari_dataset_009.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Akari_dataset_010.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Akari_dataset_011.jsonl",
+      "count": 450
+    }
+  ]
+}

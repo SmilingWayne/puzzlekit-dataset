@@ -1,0 +1,24 @@
+{
+  "name": "Herugolf",
+  "count_pbl": 592,
+  "count_sol": 0,
+  "size_min": [
+    3,
+    3
+  ],
+  "size_max": [
+    144,
+    136
+  ],
+  "count_spec": 90,
+  "shards": [
+    {
+      "file": "Herugolf_dataset_000.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Herugolf_dataset_001.jsonl",
+      "count": 92
+    }
+  ]
+}

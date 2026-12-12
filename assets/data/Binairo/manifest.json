@@ -1,0 +1,20 @@
+{
+  "name": "Binairo",
+  "count_pbl": 380,
+  "count_sol": 379,
+  "size_min": [
+    8,
+    8
+  ],
+  "size_max": [
+    20,
+    20
+  ],
+  "count_spec": 5,
+  "shards": [
+    {
+      "file": "Binairo_dataset_000.jsonl",
+      "count": 380
+    }
+  ]
+}

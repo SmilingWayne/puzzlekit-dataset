@@ -1,0 +1,24 @@
+{
+  "name": "Tasquare",
+  "count_pbl": 539,
+  "count_sol": 0,
+  "size_min": [
+    3,
+    3
+  ],
+  "size_max": [
+    31,
+    45
+  ],
+  "count_spec": 38,
+  "shards": [
+    {
+      "file": "Tasquare_dataset_000.jsonl",
+      "count": 500
+    },
+    {
+      "file": "Tasquare_dataset_001.jsonl",
+      "count": 39
+    }
+  ]
+}
