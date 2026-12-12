@@ -1,8 +1,26 @@
 # JSONL 迁移进展 · 2026-12-13
 
-第一阶段已在本地分支完成。**261 个题型，142,167 道题，10,721 道有答案，488 个分片。** [数据规格](JSONL_SPEC.md) · [最新统计](../README.md#jsonl-inventory) · [旧 ID 对照表](migration/ids.tsv)
+**存量题面迁移完成。** 322 个题型，589 个分片，180,342 道题。其中 162,221 道使用 `pzpr-url`，18,121 道使用 `pk-text`。共 24,543 道带答案。
 
-## 入库结果
+[规格](JSONL_SPEC.md) · [最新统计](../README.md#jsonl-inventory) · [旧 ID 对照表](migration/ids.tsv) · [逐题型迁移表](migration/genres.tsv)
+
+## 第二批 · 剩余 132 个旧目录
+
+| 目标格式 | 输入 | 合并 | 新增 | 旧答案处理 |
+|---|---:|---:|---:|---|
+| pzpr-url | 23,284 | 3,230 | 20,054 | 23,276 份旧文本答案待转换 |
+| pk-text | 18,121 | 0 | 18,121 | 直接保留 13,822 份文本答案 |
+| 合计 | 41,405 | 3,230 | 38,175 | 本批未求解 |
+
+原生适配逐题重开 URL 核对线索，文本按题型检查布局与参数。全批重复导入预览新增 0 条。旧分片已退出 Git 当前版本。逐题型表中的 `carried` 表示保留的文本答案数，`deferred` 表示留在历史版本中的旧答案数。[恢复方式与转换程序](../migration/README.md)
+
+- Box、CountryRoad、LITS、Magnets、Minesweeper、Skyscraper、Starbattle 共用两种 schema。LITS 原有 6,534 道，新增 9 道带空洞的文本题，共 6,543 道。
+- Hakyuu 并入 RippleEffect，Magnetic 并入 Magnets，Kakurasu 并入 Box。Foseruzu 按房间大小 4 和 5 进入 FourCells、FiveCells，大小 10 的题保留文本。
+- 旧 Patchwork 和 Renban 的规则与原生同名题型不同，分列为 PatchworkRegions 和 RenbanLatin。Kakkuru 来源是拉丁和，保留原题型文本。
+
+## 第一批 · 六个旧题型与外部 URL
+
+第一批完成时有 261 个题型、142,167 道题、10,721 份答案和 488 个分片。
 
 | 输入 | 纳入合并的记录数 | 处理 |
 |---|---:|---|
@@ -25,9 +43,8 @@
 
 [初筛清单](JSONL_INVENTORY.tsv) 记录迁移前的试算，只试转了两个题型，未计入 daily 增量。最终数量以各题型 manifest 为准。旧 ID 对照表首列为题型目录、原文件名和旧 ID 的组合，增量加 `daily/` 前缀。
 
-## 尚待处理
+## 后续
 
-- 旧 JSON 保留 132 个目录、41,405 条记录，其中 37,098 条带旧答案。部分与现有 JSONL 重合，不能直接相加。下一批优先转换 Yajilin、Heyawake、Akari、Nurikabe 的旧题和答案，按现有 ID 补全。
-- [9 道带空洞的 LITS](../assets/data/LITS/LITS_dataset_000.json) 连同答案保留在旧分片。[15 份无连线的旧答案](migration/empty-answers.tsv) 按空答案处理。pzplus 的 `nurikabe1934`、`nurikabe1941`、`lits0735`、`yajilin16210` 暂未入库。
-- `pk-text` 仍待按题型定义。当前工具只接收 pzpr 题面。转换更多题型时按规则决定是否启用旋转和镜像。
-- 本分支已移除旧采集任务。合并前核对远端 `ingest/daily` 在 `15cb016` 之后的新增记录，按增量导入。原始 CSV 快照在工作区 `research/puzsq-puzzlink/` 和 `research/pzplus-puzzlink/`，不随本仓库提交。
+- 优先按新 ID 补充原生答案，历史文本可从 `bc8cbea` 的对应分片取回。现有答案未重新求解或统一验证。
+- pzplus 的 `nurikabe1934`、`nurikabe1941`、`lits0735`、`yajilin16210` 尺寸异常，暂留原 CSV。[第一批 15 份无连线的旧答案](migration/empty-answers.tsv) 按空答案处理。
+- 本分支已移除旧采集任务。合并前核对 `ingest/daily` 在 `15cb016` 之后的新增记录。原始 CSV 在工作区 `research/puzsq-puzzlink/` 和 `research/pzplus-puzzlink/`。

@@ -1,38 +1,23 @@
-# Legacy JSON shards
+# PuzzleKit text layouts
 
-For new data see the [JSONL spec](JSONL_SPEC.md). This page describes remaining text records in `assets/data/{PuzzleName}/{PuzzleName}_dataset_YYY.json`. Counts here apply to one shard.
+See [JSONL_SPEC.md](JSONL_SPEC.md) for the record fields. The following layouts describe `pk-text` problems. A non-null solution uses the corresponding genre’s text conventions. Original tokens and region labels are significant.
 
-## File-level object
+The header starts with rows and columns. Keep any additional rule parameters. Read one whitespace-separated row per line. A dash usually marks an empty clue. The two most common layouts are a single grid and a clue grid followed by region labels.
 
-| Field | Type | Required | Description |
-|-------|------|----------|-------------|
-| `name` | string | yes | PascalCase puzzle name (`Masyu`, `Slitherlink`, …) |
-| `count` | integer | yes | Number of cases in `data` |
-| `count_sol` | integer | yes | Cases with non-empty `solution` |
-| `data` | object | yes | Map of case id → case record |
+| Genre or family | Layout details |
+|---|---|
+| Shingoki | Grid of `-`, black pearls `bN` and white pearls `wN`. The number is the length clue. |
+| LITS, Starbattle, CountryRoad | Preserve cutouts (`@` or `#`) in the partition. Starbattle includes stars per unit in the header. CountryRoad starts with a clue grid. |
+| Minesweeper | Header includes total mines. Preserve `#` holes. |
+| JigsawSudoku, KillerSudoku, KenKen, PatchworkRegions, RenbanLatin | Clues followed by a region grid. Keep operation suffixes in KenKen. |
+| Box, Gappy | Top and left clue lists. Missing Box sums remain `-`. |
+| Magnets | Positive and negative column counts, then positive and negative row counts, then given cells and tile IDs. An `x` on a tile means a given neutral magnet. |
+| Skyscraper | Maximum height and optional diagonal flag in header. Four margins and optional cell clues. |
+| TennerGrid | Playable grid followed by column sums. The final row is excluded from the header height. |
+| Mathrax | Grid followed by the interior intersections, one fewer row and column. |
+| Thermometer | Two margins and a grid of thermometer IDs with position suffixes. |
 
-After cleaning, ingest, or promote, `count` must equal `len(data)` and `count_sol` must match cases with solutions. Empty `solution` is allowed (pending a later solver); those cases count in `count` but not `count_sol`.
-
-## Case record
-
-| Field | Type | Required | Description |
-|-------|------|----------|-------------|
-| `problem` | string | yes | Multi-line dataset text (line 1: `rows cols`, then grid/clues) |
-| `solution` | string | yes* | Same layout family as `problem`; may be empty only while pending solve |
-| `source` | string | no | Original provenance URL (e.g. janko.at page). New puzz.link ingest may leave empty. |
-| `info` | string | no | Reserved metadata (`""` or JSON string) |
-| `fetched_at` | string | no | ISO-8601 timestamp on daily shards |
-| `puzzlink_url` | string | no | Community puzz.link URL when known or derivable |
-
-### Daily shard case ids
-
-`{rows}x{cols}_{seq:04d}_{site_ref}`
-
-- `{rows}x{cols}` comes from the `problem` header, not the site `?size=` catalog bucket
-- `{seq}` counts up **per size** inside that puzzle's shards
-- `{site_ref}` is the site Puzzle ID, or a daily-special date (`YYYY-MM-DD`), or `N` when there is no site identifier
-
-Examples: `8x8_0001_5483926`, `30x30_0003_2026-08-12`, `5x6_1222_N`.
+The [layout registry](../migration/text.cjs) groups every migrated source by shape. [Genre mapping](migration/genres.tsv) gives destination directory names.
 
 ## Formats
 
@@ -50,7 +35,7 @@ Each margin reads from left to right (horizontal ones) or from top to bottom (ve
 
 ### Grid Clues
 
-Indicating trivial clues on the grid. Empty clues indicated by `-`. Few puzzles have special clues repr, shown in [Puzzles](#puzzles) section.
+Indicating trivial clues on the grid. Empty clues indicated by `-`.
 
 | Puzzle                                                                                            | Repr                                                                             |
 | :------------------------------------------------------------------------------------------------ | :------------------------------------------------------------------------------- |
@@ -104,7 +89,7 @@ Example:
 | :------------------------------------------------------------------------------------------------ | :-------------------------------------------------------------------------------------------- |
 | <img src="https://cdn.jsdelivr.net/gh/SmilingWayne/picsrepo/20260602173931538.png" width="300" /> | 5 5<br>11 10 8 12 13<br>9 14 1 0 6<br>5 9 6 1 12<br>1 2 8 0 6<br>7 11 2 2 14 |
 
-## Masyu text format
+## Historical Masyu text format
 
 **Problem** — `rows cols` header, then `rows` lines of space-separated tokens:
 
@@ -129,7 +114,7 @@ ns ns - - ns ns
 ...
 ```
 
-## Slitherlink text format
+## Historical Slitherlink text format
 
 **Problem** — `rows cols` header, then `rows` lines of space-separated tokens:
 
