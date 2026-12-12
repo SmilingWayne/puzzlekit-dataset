@@ -1,8 +1,22 @@
 # PuzzleKit Dataset
 
-Browse [one JSONL file](assets/data/Masyu/Masyu_dataset_000.jsonl) or its [manifest](assets/data/Masyu/manifest.json). Each line holds one puzzle. For `pzpr-url`, append the problem to `https://puzz.link/p?` and read a non-null solution as a compressed pzpr-trace FileIO state. For `pk-text`, read the [text layout](docs/SCHEMA.md) for that genre.
+Each JSONL line contains one logic puzzle. Browse the [inventory](#jsonl-inventory) by genre or try a puzzle in your browser.
 
 [Record format](docs/JSONL_SPEC.md) · [Migration report](docs/JSONL_PLAN.md) · [Old IDs](docs/migration/ids.tsv)
+
+## Open a puzzle in your browser
+
+Try [Masyu #0](assets/data/Masyu/Masyu_dataset_000.jsonl#L1), a 6×6 puzzle with `problem` set to `mashu/6/6/00016f769000`. No installation is needed.
+
+| Try it | URL template for any `pzpr-url` record |
+|---|---|
+| [Solve on puzz.link](https://puzz.link/p?mashu/6/6/00016f769000) | `https://puzz.link/p?{problem}` |
+| [Solve on pzpr-trace](https://pzpr-trace.net/p?mashu/6/6/00016f769000) | `https://pzpr-trace.net/p?{problem}` |
+| [Reveal the solution on pzpr-trace](https://pzpr-trace.net/p?state=K6gqKCoz5spNLM4o5TLjMuPSU0BAJI4hiGMEZhhBZIwUDBUgQlyG2PWAZQzA0FCBy0ABBrlAfBBEZ8IVIGmDSEKUoXMMiFEGAA&mashu/6/6/00016f769000) | `https://pzpr-trace.net/p?state={solution}&{problem}` |
+
+Replace each placeholder with the field value from the same row, without quotes or braces. If `solution` is `null`, use either puzzle link. Otherwise, paste the solution string as stored. It opens the completed board. A step-by-step replay requires a separate recording.
+
+For `pk-text` records, see the [text layouts](docs/SCHEMA.md).
 
 ## Find and import puzzles
 
