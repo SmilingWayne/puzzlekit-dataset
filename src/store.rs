@@ -66,7 +66,7 @@ impl Store {
         let mut kept = HashMap::new();
         let mut removed = BTreeSet::new();
         for i in 0..self.rows.len() {
-            let k = key(&self.rows[i].problem)?;
+            let k = key(&self.rows[i])?;
             let index = kept.entry(k).or_insert(i);
             if *index == i {
                 continue;

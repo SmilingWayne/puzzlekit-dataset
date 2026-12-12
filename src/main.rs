@@ -28,13 +28,39 @@ struct Record {
     info: Map<String, Value>,
     #[serde(skip_serializing)]
     legacy: Option<String>,
+    #[serde(skip_serializing)]
+    genre: Option<String>,
 }
 
 // Reuse one Node process for varieties not yet ported to Rust.
 #[derive(Default)]
 struct Codec(Option<(Child, BufReader<std::process::ChildStdout>)>);
 impl Codec {
-    fn normalize(&mut self, row: &mut Record) -> Result<String> {
+    fn normalize(&mut self, row: &mut Record, names: &HashMap<String, String>) -> Result<String> {
+        match row.schema.as_str() {
+            "pk-text" => {
+                let genre = row.genre.take().ok_or("pk-text needs a genre")?;
+                if !genre.chars().all(|c| c.is_ascii_alphanumeric()) || genre.is_empty() {
+                    return Err("invalid genre".into());
+                }
+                row.problem = text_body(&row.problem);
+                let mut header = row.problem.split_whitespace();
+                let h: usize = header.next().ok_or("missing height")?.parse()?;
+                row.height = Some(h);
+                row.width = Some(header.next().ok_or("missing width")?.parse()?);
+                return Ok(genre);
+            }
+            "" | "pzpr-url" => (),
+            _ => return Err(format!("unknown schema {}", row.schema).into()),
+        }
+        let pid = self.native(row)?;
+        Ok(names
+            .get(&pid)
+            .ok_or_else(|| format!("unmapped PID {pid}"))?
+            .clone())
+    }
+
+    fn native(&mut self, row: &mut Record) -> Result<String> {
         row.schema = "pzpr-url".into();
         match Board::from_url(&row.problem, &Options::default()) {
             Ok(board) => {
@@ -73,7 +99,25 @@ impl Codec {
     }
 }
 
-fn key(body: &str) -> Result<String> {
+fn text_body(input: &str) -> String {
+    input
+        .trim()
+        .lines()
+        .map(|line| line.split_whitespace().collect::<Vec<_>>().join(" "))
+        .collect::<Vec<_>>()
+        .join("\n")
+}
+
+fn key(row: &Record) -> Result<(String, String)> {
+    let body = match row.schema.as_str() {
+        "pzpr-url" => native_key(&row.problem)?,
+        "pk-text" => text_body(&row.problem),
+        _ => return Err(format!("unknown schema {}", row.schema).into()),
+    };
+    Ok((row.schema.clone(), body))
+}
+
+fn native_key(body: &str) -> Result<String> {
     if !body.starts_with("slither/") && !body.starts_with("mashu/") {
         return Ok(body.into());
     }
@@ -121,7 +165,7 @@ impl Record {
         if self.solution.is_some() || other.solution.is_none() {
             return Ok(false);
         }
-        if self.problem == other.problem {
+        if self.schema == "pk-text" || self.problem == other.problem {
             self.solution = other.solution
         } else {
             let b = Board::from_state(other.solution.as_deref().unwrap(), &Options::default())?;
@@ -147,15 +191,24 @@ fn main() -> Result<()> {
     let names: HashMap<String, String> = serde_json::from_str(include_str!("pids.json"))?;
     let mut codec = Codec::default();
     if command == "lookup" {
-        let mut row = Record {
-            problem: args.next().ok_or("missing URL")?,
-            ..Default::default()
+        let arg = args.next().ok_or("missing URL or --text")?;
+        let mut row = if arg == "--text" {
+            Record {
+                schema: "pk-text".into(),
+                genre: args.next(),
+                problem: io::read_to_string(io::stdin())?,
+                ..Default::default()
+            }
+        } else {
+            Record {
+                problem: arg,
+                ..Default::default()
+            }
         };
-        let pid = codec.normalize(&mut row)?;
-        let name = names.get(&pid).ok_or("unmapped PID")?;
-        let target = key(&row.problem)?;
-        for r in Store::load(&root.join(name), name)?.rows {
-            if key(&r.problem)? == target {
+        let name = codec.normalize(&mut row, &names)?;
+        let target = key(&row)?;
+        for r in Store::load(&root.join(&name), &name)?.rows {
+            if key(&r)? == target {
                 println!("{name}\t{}", r.id);
                 return Ok(());
             }
@@ -165,7 +218,10 @@ fn main() -> Result<()> {
     }
     if command == "dedupe" {
         let name = args.next().ok_or("missing dataset name")?;
-        if !names.values().any(|n| n == &name) {
+        if name.is_empty()
+            || !name.chars().all(|c| c.is_ascii_alphanumeric())
+            || !root.join(&name).is_dir()
+        {
             return Err("unknown dataset".into());
         }
         let dir = root.join(&name);
@@ -177,18 +233,15 @@ fn main() -> Result<()> {
         return Ok(());
     }
     if command != "import" {
-        return Err("usage: pkdata lookup URL | pkdata dedupe NAME [--write] | pkdata import [--write] < input.jsonl".into());
+        return Err("usage: pkdata lookup URL | pkdata lookup --text NAME < problem.txt | pkdata dedupe NAME [--write] | pkdata import [--write] < input.jsonl".into());
     }
     let write = args.any(|a| a == "--write");
-    let mut groups: BTreeMap<&str, Vec<Record>> = BTreeMap::new();
+    let mut groups: BTreeMap<String, Vec<Record>> = BTreeMap::new();
     for line in io::stdin().lock().lines() {
         let mut r: Record = serde_json::from_str(&line?)?;
-        let pid = codec
-            .normalize(&mut r)
+        let name = codec
+            .normalize(&mut r, &names)
             .map_err(|e| format!("{}: {e}", r.problem))?;
-        let name = names
-            .get(&pid)
-            .ok_or_else(|| format!("unmapped PID {pid}"))?;
         groups.entry(name).or_default().push(r);
     }
     eprintln!(
@@ -196,15 +249,15 @@ fn main() -> Result<()> {
         if write { "write" } else { "preview" }
     );
     for (name, rows) in groups {
-        let dir = root.join(name);
-        let mut db = Store::load(&dir, name)?;
+        let dir = root.join(&name);
+        let mut db = Store::load(&dir, &name)?;
         let mut index = HashMap::new();
         for (i, r) in db.rows.iter().enumerate() {
-            index.entry(key(&r.problem)?).or_insert(i);
+            index.entry(key(r)?).or_insert(i);
         }
         let (mut added, mut merged, mut filled) = (0, 0, 0);
         for mut r in rows {
-            let k = key(&r.problem)?;
+            let k = key(&r)?;
             let legacy = r.legacy.take();
             let id = if let Some(&i) = index.get(&k) {
                 merged += 1;
@@ -231,7 +284,7 @@ fn main() -> Result<()> {
             db.rows.iter().filter(|r| r.solution.is_some()).count()
         );
         if write {
-            db.save(&dir, name)?;
+            db.save(&dir, &name)?;
         }
     }
     Ok(())
@@ -244,7 +297,7 @@ fn merge_rotated_solution_across_shards() -> Result<()> {
     let dir = env::temp_dir().join(format!("pkdata-{}", std::process::id()));
     std::fs::create_dir_all(&dir)?;
     let first = serde_json::json!({"id":4,"problem":"mashu/6/6/00016f769000","source":"a","height":6,"width":6,"schema":"pzpr-url"});
-    let second = serde_json::json!({"id":8,"problem":moved.to_url()?,"solution":moved.to_state()?,"source":"b"});
+    let second = serde_json::json!({"id":8,"schema":"pzpr-url","problem":moved.to_url()?,"solution":moved.to_state()?,"source":"b"});
     std::fs::write(dir.join("Masyu_dataset_000.jsonl"), first.to_string())?;
     std::fs::write(dir.join("Masyu_dataset_001.jsonl"), second.to_string())?;
     let mut db = Store::load(&dir, "Masyu")?;
