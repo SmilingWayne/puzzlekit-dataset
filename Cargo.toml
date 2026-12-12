@@ -1,0 +1,10 @@
+[package]
+name = "pkdata"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[dependencies]
+pzprst = { git = "https://github.com/SmilingWayne/pzprst", rev = "5e9b526875e11462d863968692eab22457e087a2" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
