@@ -1,7 +1,7 @@
 {
   "name": "CountryRoad",
-  "count_pbl": 663,
-  "count_sol": 0,
+  "count_pbl": 766,
+  "count_sol": 4,
   "size_min": [
     4,
     4
@@ -18,7 +18,7 @@
     },
     {
       "file": "CountryRoad_dataset_001.jsonl",
-      "count": 163
+      "count": 266
     }
   ]
 }

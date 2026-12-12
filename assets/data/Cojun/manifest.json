@@ -1,20 +1,20 @@
 {
   "name": "Cojun",
-  "count_pbl": 29,
+  "count_pbl": 149,
   "count_sol": 0,
   "size_min": [
     5,
     5
   ],
   "size_max": [
-    12,
-    21
+    17,
+    17
   ],
-  "count_spec": 7,
+  "count_spec": 10,
   "shards": [
     {
       "file": "Cojun_dataset_000.jsonl",
-      "count": 29
+      "count": 149
     }
   ]
 }

@@ -1,20 +1,20 @@
 {
   "name": "Kuroshuto",
-  "count_pbl": 39,
+  "count_pbl": 249,
   "count_sol": 0,
   "size_min": [
     4,
     4
   ],
   "size_max": [
-    13,
-    13
+    14,
+    14
   ],
-  "count_spec": 12,
+  "count_spec": 14,
   "shards": [
     {
       "file": "Kuroshuto_dataset_000.jsonl",
-      "count": 39
+      "count": 249
     }
   ]
 }

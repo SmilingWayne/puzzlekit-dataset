@@ -1,20 +1,20 @@
 {
   "name": "Nawabari",
-  "count_pbl": 19,
+  "count_pbl": 179,
   "count_sol": 0,
   "size_min": [
     6,
     5
   ],
   "size_max": [
-    10,
-    10
+    14,
+    14
   ],
-  "count_spec": 8,
+  "count_spec": 10,
   "shards": [
     {
       "file": "Nawabari_dataset_000.jsonl",
-      "count": 19
+      "count": 179
     }
   ]
 }

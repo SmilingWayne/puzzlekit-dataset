@@ -1,6 +1,6 @@
 {
   "name": "PaintArea",
-  "count_pbl": 268,
+  "count_pbl": 424,
   "count_sol": 0,
   "size_min": [
     4,
@@ -14,7 +14,7 @@
   "shards": [
     {
       "file": "PaintArea_dataset_000.jsonl",
-      "count": 268
+      "count": 424
     }
   ]
 }

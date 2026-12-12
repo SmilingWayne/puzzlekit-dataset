@@ -1,16 +1,16 @@
 {
   "name": "Shimaguni",
-  "count_pbl": 751,
+  "count_pbl": 827,
   "count_sol": 0,
   "size_min": [
     3,
     5
   ],
   "size_max": [
-    22,
-    22
+    30,
+    45
   ],
-  "count_spec": 48,
+  "count_spec": 53,
   "shards": [
     {
       "file": "Shimaguni_dataset_000.jsonl",
@@ -18,7 +18,7 @@
     },
     {
       "file": "Shimaguni_dataset_001.jsonl",
-      "count": 251
+      "count": 327
     }
   ]
 }

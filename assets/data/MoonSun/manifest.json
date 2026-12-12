@@ -1,6 +1,6 @@
 {
   "name": "MoonSun",
-  "count_pbl": 486,
+  "count_pbl": 672,
   "count_sol": 0,
   "size_min": [
     5,
@@ -10,11 +10,15 @@
     30,
     45
   ],
-  "count_spec": 24,
+  "count_spec": 43,
   "shards": [
     {
       "file": "MoonSun_dataset_000.jsonl",
-      "count": 486
+      "count": 500
+    },
+    {
+      "file": "MoonSun_dataset_001.jsonl",
+      "count": 172
     }
   ]
 }

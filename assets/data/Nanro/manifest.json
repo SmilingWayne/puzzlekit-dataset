@@ -1,6 +1,6 @@
 {
   "name": "Nanro",
-  "count_pbl": 141,
+  "count_pbl": 300,
   "count_sol": 0,
   "size_min": [
     4,
@@ -10,11 +10,11 @@
     16,
     16
   ],
-  "count_spec": 12,
+  "count_spec": 14,
   "shards": [
     {
       "file": "Nanro_dataset_000.jsonl",
-      "count": 141
+      "count": 300
     }
   ]
 }

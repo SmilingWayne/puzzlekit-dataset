@@ -1,6 +1,6 @@
 {
   "name": "Heyawake",
-  "count_pbl": 12457,
+  "count_pbl": 12972,
   "count_sol": 0,
   "size_min": [
     1,
@@ -10,7 +10,7 @@
     100,
     100
   ],
-  "count_spec": 341,
+  "count_spec": 349,
   "shards": [
     {
       "file": "Heyawake_dataset_000.jsonl",
@@ -110,7 +110,11 @@
     },
     {
       "file": "Heyawake_dataset_024.jsonl",
-      "count": 457
+      "count": 500
+    },
+    {
+      "file": "Heyawake_dataset_025.jsonl",
+      "count": 472
     }
   ]
 }

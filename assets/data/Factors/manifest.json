@@ -1,6 +1,6 @@
 {
   "name": "Factors",
-  "count_pbl": 191,
+  "count_pbl": 231,
   "count_sol": 0,
   "size_min": [
     3,
@@ -10,11 +10,11 @@
     15,
     15
   ],
-  "count_spec": 9,
+  "count_spec": 10,
   "shards": [
     {
       "file": "Factors_dataset_000.jsonl",
-      "count": 191
+      "count": 231
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "name": "Hakoiri",
-  "count_pbl": 53,
+  "count_pbl": 193,
   "count_sol": 0,
   "size_min": [
     3,
@@ -14,7 +14,7 @@
   "shards": [
     {
       "file": "Hakoiri_dataset_000.jsonl",
-      "count": 53
+      "count": 193
     }
   ]
 }
