@@ -1,0 +1,324 @@
+dataset_dir	pid	old_rows	old_solved	puzsq	pzplus	old_url	old_text_encoded	distinct_body	distinct_after_pilot_d4
+ABCEndView	easyasabc	606	606	54	53	0	0	100	100
+Akari	lightup	968	968	3152	2349	0	0	5218	5218
+Aqre	aqre	90	90	495	229	0	0	717	717
+Araf	araf	120	120	30	33	0	0	59	59
+BalanceLoop	balance	70	70	98	73	0	0	167	167
+Battleship	battleship	859	858	39	1	0	0	40	40
+Binairo		380	379	0	0	0	0	0	0
+Bosanowa	bosanowa	36	36	15	7	0	0	21	21
+Bricks		210	210	0	0	0	0	0	0
+Buraitoraito		101	100	0	0	0	0	0	0
+Burokku		250	250	0	0	0	0	0	0
+ButterflySudoku		75	75	0	0	0	0	0	0
+CanalView	canal	110	110	63	12	0	0	75	75
+CastleWall	castle	110	110	504	291	0	0	728	728
+Cave	cave	416	416	144	533	0	0	638	638
+Chocona	chocona	248	248	68	278	0	0	338	338
+Clueless1Sudoku		29	29	0	0	0	0	0	0
+Clueless2Sudoku		40	40	0	0	0	0	0	0
+CocktailLamp	cocktail	50	50	53	44	0	0	93	93
+Cojun	cojun	120	120	9	22	0	0	29	29
+ConsecutiveSudoku		211	211	0	0	0	0	0	0
+CountryRoad	country	270	270	109	583	0	0	663	663
+Creek	creek	443	440	107	514	0	0	607	607
+CurvingRoad	curving	190	190	0	0	0	0	0	0
+Detour	detour	76	76	82	56	0	0	135	135
+DiffNeighbors		140	140	0	0	0	0	0	0
+DigitalBattleship		80	80	0	0	0	0	0	0
+Dominos		581	580	0	0	0	0	0	0
+Doors		270	270	0	0	0	0	0	0
+DoppelBlock	doppelblock	240	240	117	28	0	0	143	143
+DotchiLoop	dotchi	60	60	37	9	0	0	45	45
+DoubleBack	doubleback	98	98	33	39	0	0	71	71
+EntryExit		170	170	0	0	0	0	0	0
+Eulero		290	290	0	0	0	0	0	0
+EvenOddSudoku		129	129	0	0	0	0	0	0
+Factors	factors	150	150	25	169	0	0	191	191
+Fillomino	fillomino	840	840	707	1166	0	0	1799	1799
+Fobidoshi		220	220	0	0	0	0	0	0
+Foseruzu		310	309	0	0	0	0	0	0
+Fuzuli		160	160	0	0	0	0	0	0
+Galaxies	tentaisho	577	577	343	727	0	0	1014	1014
+Gappy		405	403	0	0	0	0	0	0
+Gattai8Sudoku		120	120	0	0	0	0	0	0
+Geradeweg	geradeweg	97	97	107	116	0	0	171	171
+GokigenNaname	gokigen	780	780	105	459	0	0	548	548
+GrandTour		350	350	0	0	0	0	0	0
+Hakoiri	hakoiri	140	140	12	49	0	0	53	53
+Hakyuu		478	478	0	0	0	0	0	0
+Hanare	hanare	97	97	20	10	0	0	24	24
+Hashi	hashikake	2639	909	180	472	0	0	604	604
+Heyawake	heyawake	786	786	7350	5837	0	0	12457	12457
+Hidoku		510	510	0	0	0	0	0	0
+Hitori	hitori	941	941	122	581	0	0	680	680
+JigsawSudoku		677	677	0	0	0	0	0	0
+Juosan	juosan	79	79	20	74	0	0	87	87
+Kakkuru		356	356	0	0	0	0	0	0
+Kakurasu		280	280	0	0	0	0	0	0
+Kakuro	kakuro	995	995	124	433	0	0	536	536
+KenKen		430	430	0	0	0	0	0	0
+KillerSudoku		809	809	0	0	0	0	0	0
+Koburin	koburin	150	150	175	46	0	0	218	218
+Kuromasu	kurodoko	537	537	136	607	0	0	723	723
+Kuroshuto	kurochute	210	210	17	25	0	0	39	39
+Kurotto	kurotto	229	229	110	484	0	0	586	586
+LITS	lits	1603	410	3663	1588	0	0	4731	4731
+Linesweeper		310	310	0	0	0	0	0	0
+Magnetic		439	439	0	0	0	0	0	0
+Makaro	makaro	190	190	15	26	0	0	40	40
+MarginSudoku		149	149	0	0	0	0	0	0
+Masyu	mashu	6109	3175	2872	3144	3175	2934	9255	9239
+Mathrax		175	175	0	0	0	0	0	0
+Mejilink	mejilink	1	0	24	28	0	0	49	49
+MidLoop	midloop	2	2	222	417	0	0	626	626
+Minesweeper	mines	360	360	40	374	0	0	414	414
+MoonSun	moonsun	199	199	134	376	0	0	486	486
+Mosaic		165	104	0	0	0	0	0	0
+Munraito		359	359	0	0	0	0	0	0
+Nanbaboru		270	270	0	0	0	0	0	0
+Nanro	nanro	159	159	35	116	0	0	141	141
+Nawabari	nawabari	160	160	10	11	0	0	19	19
+Nondango	nondango	109	109	20	24	0	0	38	38
+Nonogram	nonogram	2307	2306	152	29	0	0	177	177
+Norinori	norinori	289	289	358	1183	0	0	1467	1467
+NumberCross		170	170	0	0	0	0	0	0
+NumberLink	numlin	549	549	776	1180	0	0	1788	1788
+NumberSnake		70	70	0	0	0	0	0	0
+Nurikabe	nurikabe	1091	1091	1270	2510	0	0	3567	3567
+Nurimisaki	nurimisaki	100	100	959	1318	0	0	1979	1979
+OneToX		58	58	0	0	0	0	0	0
+PaintArea	paintarea	226	226	30	242	0	0	268	268
+Patchwork	patchwork	209	209	17	3	0	0	20	20
+Pfeilzahlen		358	357	0	0	0	0	0	0
+Pills		164	163	0	0	0	0	0	0
+Pipeline		349	349	0	0	0	0	0	0
+Pipelink	pipelink	187	187	42	407	0	0	438	438
+Putteria	putteria	54	54	94	42	0	0	128	128
+RegionalYajilin	yajilin-regions	70	70	379	185	0	0	516	516
+Rekuto		220	220	0	0	0	0	0	0
+Renban	renban	150	150	19	14	0	0	30	30
+SamuraiSudoku		270	270	0	0	0	0	0	0
+Shakashaka	shakashaka	1473	367	1958	2952	0	0	4692	4692
+Shikaku	shikaku	496	496	416	1300	0	0	1644	1644
+Shimaguni	shimaguni	265	265	292	483	0	0	751	751
+Shingoki		3578	103	0	0	0	0	0	0
+Shirokuro	wblink	110	110	14	37	0	0	49	49
+ShogunSudoku		90	90	0	0	0	0	0	0
+Shugaku	shugaku	126	126	417	447	0	0	844	844
+SimpleLoop	simpleloop	67	67	891	348	0	0	1214	1214
+Skyscraper	skyscrapers	470	470	162	134	0	0	274	274
+SkyscraperSudoku		50	50	0	0	0	0	0	0
+Slitherlink	slither	5987	5968	1644	6212	4830	1157	8695	8613
+Snake	snake	230	230	74	81	0	0	153	153
+SoheiSudoku		120	120	0	0	0	0	0	0
+SquareO		120	80	0	0	0	0	0	0
+Starbattle	starbattle	309	308	224	367	0	0	551	551
+Sternenhimmel		187	187	0	0	0	0	0	0
+Stitches		110	110	0	0	0	0	0	0
+Str8t		547	547	0	0	0	0	0	0
+Sudoku	sudoku	125	125	218	863	0	0	1050	1050
+Suguru	suguru	200	200	0	0	0	0	0	0
+Sukoro	sukoro	140	140	68	103	0	0	169	169
+SumoSudoku		110	110	0	0	0	0	0	0
+Tapa	tapa	1181	0	635	653	0	0	1228	1228
+Tatamibari	tatamibari	150	150	55	194	0	0	245	245
+TennerGrid		362	361	0	0	0	0	0	0
+Tent	tents	699	699	82	49	0	0	125	125
+TerraX		80	80	0	0	0	0	0	0
+Thermometer		250	250	0	0	0	0	0	0
+TilePaint	tilepaint	377	377	23	20	0	0	39	39
+Trinairo		60	60	0	0	0	0	0	0
+Tripletts		190	190	0	0	0	0	0	0
+Usoone	usoone	129	129	35	183	0	0	213	213
+WindmillSudoku		150	150	0	0	0	0	0	0
+Yajikabe		100	100	0	0	0	0	0	0
+Yajilin	yajilin	607	607	9457	17557	0	0	25366	25366
+YinYang	yinyang	170	170	98	73	0	0	154	154
+Yonmasu		120	120	0	0	0	0	0	0
+	aho	0	0	14	13	0	0	25	25
+	akichi	0	0	91	56	0	0	142	142
+	alter	0	0	16	0	0	0	16	16
+	amibo	0	0	25	58	0	0	79	79
+	angleloop	0	0	65	41	0	0	82	82
+	anglers	0	0	21	11	0	0	32	32
+	antmill	0	0	21	12	0	0	33	33
+	aquapelago	0	0	243	9	0	0	251	251
+	aquarium	0	0	54	51	0	0	92	92
+	armyants	0	0	41	19	0	0	57	57
+	arrowflow	0	0	0	2	0	0	2	2
+	arukone	0	0	0	5	0	0	5	5
+	ayeheya	0	0	984	438	0	0	1358	1358
+	balloon	0	0	0	2	0	0	2	2
+	barns	0	0	113	221	0	0	309	309
+	bdblock	0	0	77	210	0	0	283	283
+	bdwalk	0	0	19	3	0	0	22	22
+	bonsan	0	0	7	40	0	0	45	45
+	box	0	0	44	33	0	0	75	75
+	brownies	0	0	5	3	0	0	8	8
+	bunnyhop	0	0	0	2	0	0	2	2
+	cbanana	0	0	1213	74	0	0	1278	1278
+	cbblock	0	0	6	151	0	0	156	156
+	chainedb	0	0	188	145	0	0	327	327
+	circlesquare	0	0	79	20	0	0	97	97
+	coffeemilk	0	0	36	2	0	0	38	38
+	compass	0	0	85	81	0	0	150	150
+	context	0	0	72	9	0	0	81	81
+	coral	0	0	22	9	0	0	31	31
+	crossstitch	0	0	29	7	0	0	35	35
+	cts	0	0	14	5	0	0	19	19
+	curvedata	0	0	288	219	0	0	434	434
+	dbchoco	0	0	1825	1275	0	0	2933	2933
+	diamond	0	0	0	4	0	0	4	4
+	disloop	0	0	15	7	0	0	20	20
+	dominion	0	0	79	13	0	0	90	90
+	dosufuwa	0	0	79	70	0	0	135	135
+	evolmino	0	0	405	20	0	0	414	414
+	familyphoto	0	0	17	3	0	0	20	20
+	fillmat	0	0	27	11	0	0	34	34
+	firefly	0	0	316	1107	0	0	1385	1385
+	firewalk	0	0	0	3	0	0	3	3
+	fivecells	0	0	147	439	0	0	538	538
+	forestwalk	0	0	0	4	0	0	4	4
+	fourcells	0	0	16	22	0	0	37	37
+	fracdiv	0	0	5	3	0	0	8	8
+	goishi	0	0	18	10	0	0	28	28
+	guidearrow	0	0	494	53	0	0	542	542
+	haisu	0	0	72	65	0	0	128	128
+	hebi	0	0	229	433	0	0	638	638
+	herugolf	0	0	223	422	0	0	592	592
+	heteromino	0	0	170	30	0	0	194	194
+	heyablock	0	0	23	16	0	0	39	39
+	heyabon	0	0	7	13	0	0	18	18
+	heyapin	0	0	6	0	0	0	6	6
+	hinge	0	0	27	13	0	0	40	40
+	icebarn	0	0	251	648	0	0	837	837
+	icelom	0	0	80	68	0	0	139	139
+	icelom2	0	0	10	1	0	0	11	11
+	icewalk	0	0	114	31	0	0	144	144
+	ichimaga	0	0	18	13	0	0	31	31
+	ichimagam	0	0	12	10	0	0	17	17
+	ichimagax	0	0	0	3	0	0	3	3
+	interbd	0	0	29	36	0	0	59	59
+	invlitso	0	0	196	0	0	0	196	196
+	kaero	0	0	58	102	0	0	139	139
+	kaidan	0	0	24	3	0	0	27	27
+	kaisu	0	0	33	3	0	0	36	36
+	kakuru	0	0	16	2	0	0	18	18
+	kazunori	0	0	19	20	0	0	39	39
+	keywest	0	0	0	2	0	0	2	2
+	kinkonkan	0	0	38	294	0	0	326	326
+	kissing	0	0	87	0	0	0	87	87
+	kouchoku	0	0	36	35	0	0	63	63
+	kramma	0	0	17	5	0	0	21	21
+	kramman	0	0	4	3	0	0	7	7
+	kropki	0	0	92	90	0	0	160	160
+	kurarin	0	0	0	2	0	0	2	2
+	kuroclone	0	0	84	29	0	0	106	106
+	kuromenbun	0	0	0	3	0	0	3	3
+	kusabi	0	0	7	22	0	0	28	28
+	ladders	0	0	12	1	0	0	13	13
+	lapaz	0	0	64	26	0	0	89	89
+	lightshadow	0	0	103	30	0	0	130	130
+	lineofsight	0	0	7	0	0	0	7	7
+	lither	0	0	69	8	0	0	76	76
+	lohkous	0	0	96	13	0	0	109	109
+	lollipops	0	0	23	8	0	0	30	30
+	lookair	0	0	45	151	0	0	189	189
+	loopsp	0	0	44	14	0	0	52	52
+	loute	0	0	10	9	0	0	19	19
+	magnets	0	0	6	1	0	0	7	7
+	mannequin	0	0	40	1	0	0	41	41
+	martini	0	0	21	6	0	0	27	27
+	maxi	0	0	63	47	0	0	108	108
+	meander	0	0	13	16	0	0	27	27
+	minarism	0	0	17	49	0	0	64	64
+	mintonette	0	0	0	2	0	0	2	2
+	mirrorbk	0	0	15	2	0	0	17	17
+	mochikoro	0	0	100	315	0	0	403	403
+	mochinyoro	0	0	15	24	0	0	38	38
+	mrtile	0	0	38	0	0	0	38	38
+	mukkonn	0	0	28	6	0	0	34	34
+	myopia	0	0	32	3	0	0	35	35
+	nagare	0	0	77	187	0	0	251	251
+	nagenawa	0	0	54	46	0	0	75	75
+	nanameguri	0	0	121	7	0	0	127	127
+	news	0	0	8	1	0	0	9	9
+	nikoji	0	0	42	23	0	0	63	63
+	norinuri	0	0	68	7	0	0	74	74
+	nothing	0	0	85	1	0	0	86	86
+	nothree	0	0	1024	8	0	0	1029	1029
+	numrope	0	0	28	4	0	0	31	31
+	nuribou	0	0	63	183	0	0	238	238
+	nurimaze	0	0	503	706	0	0	1152	1152
+	nuriuzu	0	0	28	3	0	0	31	31
+	oneroom	0	0	34	11	0	0	45	45
+	onsen	0	0	73	53	0	0	115	115
+	ovotovata	0	0	12	7	0	0	19	19
+	oyakodori	0	0	87	3	0	0	89	89
+	parquet	0	0	16	6	0	0	22	22
+	pencils	0	0	216	193	0	0	386	386
+	pentatouch	0	0	32	3	0	0	35	35
+	pentominous	0	0	204	28	0	0	231	231
+	pentopia	0	0	41	9	0	0	49	49
+	pipelinkr	0	0	6	8	0	0	13	13
+	ququ	0	0	44	9	0	0	53	53
+	railpool	0	0	45	43	0	0	88	88
+	rassi	0	0	79	12	0	0	88	88
+	rectslider	0	0	42	68	0	0	106	106
+	reflect	0	0	98	447	0	0	524	524
+	remlen	0	0	7	19	0	0	26	26
+	ringring	0	0	201	222	0	0	412	412
+	ripple	0	0	383	136	0	0	501	501
+	roma	0	0	32	14	0	0	42	42
+	roundtrip	0	0	22	3	0	0	25	25
+	sananko	0	0	0	3	0	0	3	3
+	sashigane	0	0	475	924	0	0	1182	1182
+	sashikazune	0	0	5	3	0	0	8	8
+	satogaeri	0	0	41	46	0	0	78	78
+	scrin	0	0	74	57	0	0	108	108
+	shwolf	0	0	64	277	0	0	335	335
+	simplegako	0	0	31	2	0	0	33	33
+	slalom	0	0	605	664	0	0	1178	1178
+	slashpack	0	0	27	3	0	0	30	30
+	snakeegg	0	0	0	1	0	0	1	1
+	snakepit	0	0	29	6	0	0	33	33
+	squarejam	0	0	184	27	0	0	209	209
+	statuepark	0	0	172	61	0	0	233	233
+	stostone	0	0	181	294	0	0	446	446
+	sukororoom	0	0	3	3	0	0	6	6
+	swslither	0	0	0	3	0	0	3	3
+	symmarea	0	0	58	13	0	0	67	67
+	tachibk	0	0	24	0	0	0	24	24
+	tajmahal	0	0	12	7	0	0	19	19
+	takoyaki	0	0	118	26	0	0	131	131
+	tapaloop	0	0	143	64	0	0	198	198
+	tasquare	0	0	143	421	0	0	539	539
+	tateyoko	0	0	19	204	0	0	219	219
+	tawa	0	0	43	71	0	0	109	109
+	teri	0	0	0	2	0	0	2	2
+	tetrochain	0	0	83	5	0	0	88	88
+	tetrominous	0	0	20	0	0	0	20	20
+	tilecity	0	0	0	2	0	0	2	2
+	toichika	0	0	69	67	0	0	116	116
+	toichika2	0	0	8	1	0	0	9	9
+	tontonbeya	0	0	62	8	0	0	67	67
+	tontti	0	0	10	1	0	0	11	11
+	trainstations	0	0	18	5	0	0	23	23
+	tren	0	0	20	8	0	0	27	27
+	triplace	0	0	45	15	0	0	59	59
+	tslither	0	0	13	3	0	0	16	16
+	turnaround	0	0	0	3	0	0	3	3
+	usotatami	0	0	18	7	0	0	20	20
+	view	0	0	24	34	0	0	53	53
+	voxas	0	0	55	28	0	0	82	82
+	vslither	0	0	8	3	0	0	11	11
+	wafusuma	0	0	6	6	0	0	12	12
+	wagiri	0	0	12	163	0	0	173	173
+	walllogic	0	0	24	35	0	0	54	54
+	waterwalk	0	0	78	4	0	0	81	81
+	wittgen	0	0	32	5	0	0	37	37
+	yajikazu	0	0	132	536	0	0	643	643
+	yajisoko	0	0	37	9	0	0	45	45
+	yajitatami	0	0	26	11	0	0	37	37
+	yosenabe	0	0	15	236	0	0	248	248

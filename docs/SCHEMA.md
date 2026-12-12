@@ -1,5 +1,7 @@
 # Dataset JSON Schema
 
+For the JSONL migration, see the [JSONL spec](JSONL_SPEC.md) and [rollout plan](JSONL_PLAN.md).
+
 Canonical storage for puzzle instances under `assets/data/{PuzzleName}/`.
 
 Preferred layout is numbered shards only:
