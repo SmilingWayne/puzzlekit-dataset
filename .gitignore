@@ -167,3 +167,5 @@ integrations/
 
 /target/
 !assets/data/*/*_dataset_*.jsonl
+
+ingest/reports/
